@@ -1,0 +1,22 @@
+name: SBI Card Set A lounges
+lounges:
+  - air/amd/the-lounge-t1-dom
+  - air/blr/080-international-lounge-t2-intl
+  - air/blr/080-lounge-west-2-t1-dom
+  - air/bom/adani-east-lounge-t2-intl
+  - air/bom/adani-lounge-t1-dom
+  - air/bom/adani-lounge-t2-dom
+  - air/ccu/travel-club-dom
+  - air/ccu/travel-club-intl
+  - air/del/encalm-lounge-t1-dom
+  - air/del/encalm-lounge-t3-dom
+  - air/del/encalm-lounge-t3-intl
+  - air/hyd/encalm-lounge-t1-dom
+  - air/hyd/encalm-lounge-t1-intl
+  - air/maa/travel-club-b-t1-dom
+  - air/maa/travel-club-t2-intl
+  - air/pnq/elysian-lounge-dom
+sources:
+  - label: SBI Card lounge access
+    url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+verifiedAt: 2026-12-25

@@ -1,0 +1,48 @@
+code: GOX
+name: Manohar International Airport
+city: North Goa
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/gox/encalm-lounge-t1-dom
+    name: Encalm Lounge
+    terminal: T1
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/gox/encalm-lounge-t1-intl
+    name: Encalm Lounge
+    terminal: T1
+    area: international
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/gox/travel-club
+    name: Travel Club Lounge
+    terminal: T1
+    area: domestic

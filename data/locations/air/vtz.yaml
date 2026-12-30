@@ -1,0 +1,18 @@
+code: VTZ
+name: Visakhapatnam International Airport
+city: Visakhapatnam
+country: IN
+lounges:
+  - id: air/vtz/airr-lounge-dom
+    name: Airr Lounge
+    area: domestic
+    status: open
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+    verifiedAt: 2026-12-25

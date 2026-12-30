@@ -1,0 +1,9 @@
+name: Etihad Guest Premier
+type: credit-card
+issuer: sbi-card
+status: replaced
+discontinuedOn: 2026-03-31
+replacedBy: sbi-card/miles
+sources:
+  - label: SBI Card notice
+    url: https://www.sbicard.com/json/templatedata/product/card/data/en/personal/etihad-guest-sbi-premier-card.json

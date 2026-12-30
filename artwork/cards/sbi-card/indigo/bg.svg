@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+<defs>
+    
+    <linearGradient id="panel" gradientUnits="userSpaceOnUse" x1="900" y1="800" x2="1060" y2="760">
+      <stop offset="0" stop-color="#d9e5f5" />
+      <stop offset="1" stop-color="#cad9f0" />
+    </linearGradient>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="1000" y1="768" x2="1100" y2="703">
+      <stop offset="0" stop-color="#f1f3f5" />
+      <stop offset="0.35" stop-color="#f8f9fa" />
+      <stop offset="1" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <path fill="#14068d" d="M0 0h1586v1000H0z" />
+  <g fill="#ffffff">
+    <circle cx="669" cy="350" r="6.5" />
+    <circle cx="683" cy="364" r="6.5" />
+    <circle cx="696" cy="378" r="6.5" />
+    <circle cx="716" cy="378" r="6.5" />
+    <circle cx="736" cy="378" r="6.5" />
+    <circle cx="756" cy="378" r="6.5" />
+    <circle cx="775" cy="378" r="6.5" />
+    <circle cx="696" cy="397" r="6.5" />
+    <circle cx="696" cy="417" r="6.5" />
+    <circle cx="696" cy="436" r="6.5" />
+    <circle cx="696" cy="456" r="6.5" />
+    <circle cx="716" cy="397" r="6.5" />
+    <circle cx="730" cy="411" r="6.5" />
+    <circle cx="744" cy="425" r="6.5" />
+    <circle cx="758" cy="439" r="6.5" />
+    <circle cx="772" cy="453" r="6.5" />
+    <circle cx="791" cy="453" r="6.5" />
+    <circle cx="811" cy="453" r="6.5" />
+    <circle cx="772" cy="473" r="6.5" />
+    <circle cx="772" cy="492" r="6.5" />
+  </g>
+  <path fill="#8fb4d0" d="M984 934L1061 986L1078 962z" />
+  <path fill="url(#panel)" d="M850 533L958 910Q964 930 986 936L1158 983L1060 800z" />
+  <path fill="none" stroke="#f4f8fd" stroke-width="3" d="M850 533L958 910Q964 930 986 936L1157 982" />
+  <path fill="url(#paper)" d="M849 531L1498 1000H1170L1156 982z" />
+</svg>

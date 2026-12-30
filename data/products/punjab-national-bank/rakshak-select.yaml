@@ -1,0 +1,26 @@
+name: Rakshak Select
+type: credit-card
+issuer: punjab-national-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: PNB card page
+        url: https://creditcard.pnb.bank.in/types8.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: PNB card page
+        url: https://creditcard.pnb.bank.in/types8.html
+    verifiedAt: 2026-12-25

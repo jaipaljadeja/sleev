@@ -1,0 +1,13 @@
+name: Swiggy
+type: credit-card
+issuer: hdfc-bank
+status: discontinued
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+notes: HDFC Bank is moving this card to Swiggy Ornge or Swiggy BLCK in phases. It keeps its benefits until yours is moved.
+sources:
+  - label: HDFC Bank questions about the move
+    url: https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/faq-swiggy-migration-29-10-2026.pdf

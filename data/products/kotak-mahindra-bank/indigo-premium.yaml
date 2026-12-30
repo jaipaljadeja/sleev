@@ -1,0 +1,19 @@
+name: IndiGo Premium
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Kotak credit card questions
+        url: https://www.kotak.bank.in/en/get-help/credit-card.html
+    verifiedAt: 2026-12-25

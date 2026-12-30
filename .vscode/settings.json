@@ -1,0 +1,12 @@
+{
+  "yaml.schemas": {
+    "./schema/issuer.json": "data/issuers/*.yaml",
+    "./schema/product.json": "data/products/*/*.yaml",
+    "./schema/location.json": "data/locations/*/*.yaml",
+    "./schema/lounge-set.json": "data/lounge-sets/*/*.yaml",
+    "./schema/networks.json": "data/registries/networks.yaml",
+    "./schema/variants.json": "data/registries/variants.yaml",
+    "./schema/categories.json": "data/registries/categories.yaml",
+    "./schema/programs.json": "data/registries/programs.yaml"
+  }
+}

@@ -1,0 +1,25 @@
+name: Swiggy Ornge
+type: credit-card
+issuer: hdfc-bank
+aliases:
+  - Swiggy Orange
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+fees:
+  joining:
+    amount: "500"
+    currency: INR
+  annual:
+    amount: "500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹1.5 lakh in a year.
+  sources:
+    - label: HDFC Bank card page
+      url: https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card
+  verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank card page
+    url: https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card

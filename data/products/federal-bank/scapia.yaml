@@ -1,0 +1,25 @@
+name: Scapia
+type: credit-card
+issuer: federal-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: month
+        holder: primary
+    sources:
+      - label: Scapia
+        url: https://www.scapia.cards/
+      - label: Federal Bank lounge terms
+        url: https://www.federal.bank.in/airport-lounge-access-for-credit-cards-terms-and-conditions
+    verifiedAt: 2026-12-25

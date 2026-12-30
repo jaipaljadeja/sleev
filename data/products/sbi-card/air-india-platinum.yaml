@@ -1,0 +1,20 @@
+name: Air India Platinum
+type: credit-card
+issuer: sbi-card
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      coverage:
+        set: sbi-card/set-a
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html
+    verifiedAt: 2026-12-25

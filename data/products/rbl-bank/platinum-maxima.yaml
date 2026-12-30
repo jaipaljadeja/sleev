@@ -1,0 +1,27 @@
+name: Platinum Maxima
+type: credit-card
+issuer: rbl-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "35000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: rbl-bank/credit-cards
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-maxima-credit-card
+    verifiedAt: 2026-12-25

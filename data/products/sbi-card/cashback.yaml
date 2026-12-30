@@ -1,0 +1,10 @@
+name: Cashback
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+sources:
+  - label: SBI Card
+    url: https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-tnc-booklet.pdf
+verifiedAt: 2026-12-25

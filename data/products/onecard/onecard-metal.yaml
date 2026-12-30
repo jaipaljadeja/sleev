@@ -1,0 +1,8 @@
+name: OneCard Metal
+type: credit-card
+issuer: onecard
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa

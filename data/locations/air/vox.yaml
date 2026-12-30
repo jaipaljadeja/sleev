@@ -1,0 +1,34 @@
+code: VOX
+name: Alluri Sitarama Raju International Airport
+city: Bhogapuram
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/vox/encalm-lounge-t1-dom
+    name: Encalm Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/vox/encalm-lounge-t1-intl
+    name: Encalm Lounge
+    terminal: T1
+    area: international
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

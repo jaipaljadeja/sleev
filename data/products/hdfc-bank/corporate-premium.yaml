@@ -1,0 +1,34 @@
+name: Corporate Premium
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 5
+        period: quarter
+      coverage:
+        set: hdfc-bank/hdfc-corporate-card
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      program: priority-pass
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card
+    verifiedAt: 2026-12-25

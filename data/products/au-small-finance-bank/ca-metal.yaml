@@ -1,0 +1,22 @@
+name: CA Metal
+type: credit-card
+issuer: au-small-finance-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: au-small-finance-bank/au-credit-card
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: AU Small Finance Bank lounge terms
+        url: https://www.au.bank.in/pdf/zenith-plus-credit-card/au-small-finance-bank-cc-airport-lounge-terms-conditions.pdf
+    verifiedAt: 2026-12-25

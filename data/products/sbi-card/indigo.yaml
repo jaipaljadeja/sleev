@@ -1,0 +1,25 @@
+name: IndiGo
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/indigo-sbi-card.html
+    verifiedAt: 2026-12-25

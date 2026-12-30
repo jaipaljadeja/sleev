@@ -1,0 +1,29 @@
+name: Pioneer Heritage
+type: credit-card
+issuer: indusind-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      coverage:
+        set: indusind-bank/premium
+      note: The older version of this card gets 2 per quarter.
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-heritage-credit-card.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      program: priority-pass
+      note: The older version of this card gets 2 per quarter.
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-heritage-credit-card.html
+    verifiedAt: 2026-12-25

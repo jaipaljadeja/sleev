@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+<defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="1477" y2="738">
+      <stop offset="0" stop-color="#17468c" />
+      <stop offset="0.19" stop-color="#29458d" />
+      <stop offset="0.25" stop-color="#2d458e" />
+      <stop offset="0.362" stop-color="#37458f" />
+      <stop offset="0.417" stop-color="#49438f" />
+      <stop offset="0.474" stop-color="#5b428e" />
+      <stop offset="0.529" stop-color="#673f8e" />
+      <stop offset="0.584" stop-color="#753e8d" />
+      <stop offset="0.64" stop-color="#813b8d" />
+      <stop offset="0.696" stop-color="#8e398c" />
+      <stop offset="0.807" stop-color="#a6328a" />
+      <stop offset="0.897" stop-color="#b72b89" />
+      <stop offset="0.952" stop-color="#c22388" />
+      <stop offset="1" stop-color="#ca1f88" />
+    </linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="1174" y1="765" x2="1203" y2="725">
+      <stop offset="0" stop-color="#7a1c70" stop-opacity="0.35" />
+      <stop offset="0.5" stop-color="#7a1c70" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#7a1c70" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="panel" gradientUnits="userSpaceOnUse" x1="900" y1="800" x2="1060" y2="760">
+      <stop offset="0" stop-color="#d04596" />
+      <stop offset="1" stop-color="#cb3f91" />
+    </linearGradient>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="1000" y1="768" x2="1100" y2="703">
+      <stop offset="0" stop-color="#f1f3f5" />
+      <stop offset="0.35" stop-color="#f8f9fa" />
+      <stop offset="1" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1586v1000H0z" />
+  <g fill="#ffffff">
+    <circle cx="666" cy="350" r="6.5" />
+    <circle cx="680" cy="364" r="6.5" />
+    <circle cx="693" cy="378" r="6.5" />
+    <circle cx="713" cy="378" r="6.5" />
+    <circle cx="733" cy="378" r="6.5" />
+    <circle cx="753" cy="378" r="6.5" />
+    <circle cx="772" cy="378" r="6.5" />
+    <circle cx="693" cy="397" r="6.5" />
+    <circle cx="693" cy="417" r="6.5" />
+    <circle cx="693" cy="436" r="6.5" />
+    <circle cx="693" cy="456" r="6.5" />
+    <circle cx="713" cy="397" r="6.5" />
+    <circle cx="727" cy="411" r="6.5" />
+    <circle cx="741" cy="425" r="6.5" />
+    <circle cx="755" cy="439" r="6.5" />
+    <circle cx="769" cy="453" r="6.5" />
+    <circle cx="788" cy="453" r="6.5" />
+    <circle cx="808" cy="453" r="6.5" />
+    <circle cx="769" cy="473" r="6.5" />
+    <circle cx="769" cy="492" r="6.5" />
+  </g>
+  <path fill="url(#shade)" d="M849 531L1586 960V1000H1498z" />
+  <path fill="#ea52a0" d="M984 934L1061 986L1078 962z" />
+  <path fill="url(#panel)" d="M850 533L958 910Q964 930 986 936L1158 983L1060 800z" />
+  <path fill="none" stroke="#dc62a8" stroke-width="3" d="M850 533L958 910Q964 930 986 936L1157 982" />
+  <path fill="url(#paper)" d="M849 531L1498 1000H1170L1156 982z" />
+</svg>

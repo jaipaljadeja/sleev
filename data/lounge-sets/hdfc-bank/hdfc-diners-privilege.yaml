@@ -1,0 +1,25 @@
+name: HDFC Diners Privilege lounges
+lounges:
+  - air/amd/the-lounge-t1-dom
+  - air/blr/080-lounge-east-t1-dom
+  - air/blr/080-lounge-t2-dom
+  - air/blr/080-lounge-west-1-t1-dom
+  - air/blr/080-lounge-west-2-t1-dom
+  - air/bom/adani-lounge-t1-dom
+  - air/bom/adani-lounge-t2-dom
+  - air/bom/travel-club-t1-dom
+  - air/ccu/travel-club-annex-dom
+  - air/ccu/travel-club-annex-intl
+  - air/ccu/travel-club-dom
+  - air/ccu/travel-club-intl
+  - air/del/encalm-lounge-t2-dom
+  - air/del/encalm-lounge-t3-dom
+  - air/hyd/encalm-lounge-t1-dom
+  - air/idr/primus-lounge-t1-dom
+  - air/maa/travel-club-a-t1-dom
+  - air/maa/travel-club-b-t1-dom
+  - air/maa/travel-club-t4-dom
+verifiedAt: 2026-12-25
+sources:
+  - label: Hoi lounge list
+    url: https://lms.hoi.in/lounge-list/hdfc-diners-privilege

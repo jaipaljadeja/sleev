@@ -1,0 +1,26 @@
+name: Stable Money
+type: credit-card
+issuer: suryoday-small-finance-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: Suryoday Bank card page
+        url: https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-select/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: Suryoday Bank card page
+        url: https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-select/
+    verifiedAt: 2026-12-25

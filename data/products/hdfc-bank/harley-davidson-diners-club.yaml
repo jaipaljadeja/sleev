@@ -1,0 +1,43 @@
+name: Harley-Davidson Diners Club
+type: credit-card
+issuer: hdfc-bank
+aliases:
+  - H.O.G Diners Club
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: diners-club
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: hdfc-bank/hdfc-diners
+      note: Domestic and international visits share one limit of 2 per quarter.
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/harley-davidson-diners-club-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+      note: Domestic and international visits share one limit of 2 per quarter.
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/harley-davidson-diners-club-credit-card
+    verifiedAt: 2026-12-25

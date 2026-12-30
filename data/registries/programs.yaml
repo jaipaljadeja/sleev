@@ -1,0 +1,21 @@
+- id: dreamfolks
+  kind: lounge-platform
+  name: DreamFolks
+- id: elite-assist
+  kind: app-program
+  name: Elite Assist
+- id: loungekey
+  kind: lounge-network
+  name: LoungeKey
+- id: mastercard-travel-pass
+  kind: app-program
+  name: Mastercard Travel Pass
+- id: priority-pass
+  kind: lounge-network
+  name: Priority Pass
+- id: rupay-lounge-program
+  kind: network-program
+  name: RuPay Lounge Program
+- id: visa-airport-companion
+  kind: app-program
+  name: Visa Airport Companion

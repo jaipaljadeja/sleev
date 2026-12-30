@@ -1,0 +1,77 @@
+code: ATQ
+name: Sri Guru Ram Dass Ji International Airport
+city: Amritsar
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/atq/airr-lounge-t2-intl
+    name: Airr Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/atq/costa-coffee-dom
+    name: Costa Coffee
+    area: domestic
+    hours: 05:00 – 00:00
+    status: open
+    accepts:
+      programs: &a1
+        - priority-pass
+      networks:
+        - visa
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/sri-guru-ram-dass-jee-international/atq3d-costa-coffee
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+    note: A café. Your visit covers one drink and one snack.
+  - id: air/atq/costa-coffee-intl
+    name: Costa Coffee
+    area: international
+    hours: 24 hours
+    status: open
+    accepts:
+      programs: *a1
+      networks:
+        - visa
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/sri-guru-ram-dass-jee-international/atq5d-costa-coffee
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+    note: A café. Your visit covers one drink and one snack.
+  - id: air/atq/primus-lounge-t1-dom
+    name: Primus Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

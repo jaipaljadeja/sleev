@@ -1,0 +1,21 @@
+name: MoneyBack+
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+  - network: visa
+fees:
+  joining:
+    amount: "500"
+    currency: INR
+  annual:
+    amount: "500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹50,000 in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card
+  verifiedAt: 2026-12-25

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="145" y1="0" x2="1000" y2="0">
+      <stop offset="0" stop-color="#d9bd55" />
+      <stop offset="1" stop-color="#fcdc2c" />
+    </linearGradient>
+    <g id="a">
+      <circle cx="145.0" cy="0" r="3.9" />
+      <circle cx="196.6" cy="0" r="4.0" />
+      <circle cx="248.1" cy="0" r="4.2" />
+      <circle cx="299.7" cy="0" r="4.3" />
+      <circle cx="351.2" cy="0" r="4.5" />
+      <circle cx="402.8" cy="0" r="4.7" />
+      <circle cx="454.4" cy="0" r="4.8" />
+      <circle cx="505.9" cy="0" r="5.0" />
+      <circle cx="557.5" cy="0" r="5.1" />
+      <circle cx="609.0" cy="0" r="5.3" />
+      <circle cx="660.6" cy="0" r="5.4" />
+      <circle cx="712.2" cy="0" r="5.5" />
+      <circle cx="763.7" cy="0" r="5.7" />
+      <circle cx="815.3" cy="0" r="5.8" />
+      <circle cx="866.8" cy="0" r="6.0" />
+      <circle cx="918.4" cy="0" r="6.2" />
+      <circle cx="970.0" cy="0" r="6.3" />
+      <circle cx="1021.5" cy="0" r="6.4" />
+      <circle cx="1073.1" cy="0" r="6.6" />
+      <circle cx="1124.6" cy="0" r="6.8" />
+      <circle cx="1176.2" cy="0" r="6.9" />
+      <circle cx="1227.8" cy="0" r="7.0" />
+      <circle cx="1279.3" cy="0" r="7.2" />
+      <circle cx="1330.9" cy="0" r="7.3" />
+      <circle cx="1382.4" cy="0" r="7.5" />
+    </g>
+    <g id="b">
+      <circle cx="170.8" cy="0" r="4.0" />
+      <circle cx="222.3" cy="0" r="4.1" />
+      <circle cx="273.9" cy="0" r="4.3" />
+      <circle cx="325.5" cy="0" r="4.4" />
+      <circle cx="377.0" cy="0" r="4.6" />
+      <circle cx="428.6" cy="0" r="4.7" />
+      <circle cx="480.1" cy="0" r="4.9" />
+      <circle cx="531.7" cy="0" r="5.0" />
+      <circle cx="583.3" cy="0" r="5.2" />
+      <circle cx="634.8" cy="0" r="5.3" />
+      <circle cx="686.4" cy="0" r="5.5" />
+      <circle cx="737.9" cy="0" r="5.6" />
+      <circle cx="789.5" cy="0" r="5.8" />
+      <circle cx="841.1" cy="0" r="5.9" />
+      <circle cx="892.6" cy="0" r="6.1" />
+      <circle cx="944.2" cy="0" r="6.2" />
+      <circle cx="995.7" cy="0" r="6.4" />
+      <circle cx="1047.3" cy="0" r="6.5" />
+      <circle cx="1098.9" cy="0" r="6.7" />
+      <circle cx="1150.4" cy="0" r="6.8" />
+      <circle cx="1202.0" cy="0" r="7.0" />
+      <circle cx="1253.5" cy="0" r="7.1" />
+      <circle cx="1305.1" cy="0" r="7.3" />
+      <circle cx="1356.7" cy="0" r="7.4" />
+    </g>
+  </defs>
+  <path d="M0 0h1586v1000H0z" />
+  <g fill="url(#gold)">
+    <use href="#a" y="520.5" />
+    <use href="#a" y="562.7" />
+    <use href="#a" y="604.8" />
+    <use href="#a" y="647" />
+    <use href="#b" y="541.6" />
+    <use href="#b" y="583.7" />
+    <use href="#b" y="625.9" />
+  </g>
+</svg>

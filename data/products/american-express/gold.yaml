@@ -1,0 +1,17 @@
+name: Gold
+type: credit-card
+issuer: american-express
+networks:
+  - network: american-express
+fees:
+  joining:
+    amount: "1000"
+    currency: INR
+  annual:
+    amount: "4500"
+    currency: INR
+  note: Plus GST.
+  sources:
+    - label: American Express fees
+      url: https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf
+  verifiedAt: 2026-12-25

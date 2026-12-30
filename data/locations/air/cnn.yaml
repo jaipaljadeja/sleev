@@ -1,0 +1,41 @@
+code: CNN
+name: Kannur International Airport
+city: Kannur
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/cnn/pearl-lounge-t1-dom
+    name: Pearl Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/cnn/pearl-lounge-t1-intl
+    name: Pearl Lounge
+    terminal: T1
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

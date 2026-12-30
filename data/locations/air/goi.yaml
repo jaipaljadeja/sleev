@@ -1,0 +1,43 @@
+code: GOI
+name: Goa International Airport
+city: Goa
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/goi/good-times
+    name: The Good Times Lounge
+    terminal: T1
+    area: domestic
+  - id: air/goi/travel-club-t1-dom
+    name: Travel Club
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/goi/travel-club-t1-intl
+    name: Travel Club
+    terminal: T1
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

@@ -1,0 +1,6 @@
+name: League Platinum
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: light

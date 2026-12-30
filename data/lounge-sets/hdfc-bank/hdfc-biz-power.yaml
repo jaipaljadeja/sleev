@@ -1,0 +1,46 @@
+name: BizPower lounges
+lounges:
+  - air/amd/the-lounge-t1-dom
+  - air/atq/primus-lounge-t1-dom
+  - air/blr/080-international-lounge-t2-intl
+  - air/blr/080-lounge-east-t1-dom
+  - air/blr/080-lounge-t2-dom
+  - air/blr/080-lounge-west-1-t1-dom
+  - air/blr/080-lounge-west-2-t1-dom
+  - air/bom/adani-lounge-t1-dom
+  - air/bom/adani-lounge-t2-dom
+  - air/bom/adani-silver-lounge-t2-intl
+  - air/ccu/travel-club-annex-dom
+  - air/ccu/travel-club-annex-intl
+  - air/ccu/travel-club-dom
+  - air/ccu/travel-club-intl
+  - air/cjb/blackberry-lounge-t1-dom
+  - air/cok/earth-lounge-t1-dom
+  - air/cok/earth-lounge-t3-intl
+  - air/ded/carnations-lounge-t1-dom
+  - air/del/encalm-lounge-t1-dom
+  - air/del/encalm-lounge-t2-dom
+  - air/del/encalm-lounge-t3-dom
+  - air/del/encalm-lounge-t3-intl
+  - air/gox/encalm-lounge-t1-dom
+  - air/gox/encalm-lounge-t1-intl
+  - air/hyd/encalm-lounge-t1-dom
+  - air/hyd/encalm-lounge-t1-intl
+  - air/idr/primus-lounge-t1-dom
+  - air/ixc/primus-lounge-t1-dom
+  - air/ixc/primus-lounge-t2-intl
+  - air/jai/adani-lounge-t2-dom
+  - air/lko/adani-lounge-t3-dom
+  - air/maa/travel-club-a-t1-dom
+  - air/maa/travel-club-b-t1-dom
+  - air/maa/travel-club-t2-intl
+  - air/maa/travel-club-t4-dom
+  - air/nmi/adani-lounge-t1-dom
+  - air/pnq/elysian-lounge-dom
+  - air/sxr/paahun-lounge-t1-dom
+  - air/trv/the-lounge-t2-intl
+  - air/vns/take-off-bar-and-lounge-t1-dom
+verifiedAt: 2026-12-25
+sources:
+  - label: Hoi lounge list
+    url: https://lms.hoi.in/lounge-list/hdfc-biz-power

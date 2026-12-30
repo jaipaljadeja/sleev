@@ -1,0 +1,75 @@
+name: FIRST Wealth
+type: credit-card
+issuer: idfc-first-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+    variant: visa/infinite
+fees:
+  joining:
+    amount: "0"
+    currency: INR
+  annual:
+    amount: "0"
+    currency: INR
+  sources:
+    - label: IDFC FIRST Bank fees
+      url: https://www.idfcfirst.bank.in/credit-card/wealth
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: Railway Lounges
+    loungeAccess:
+      state: known
+      where: railway
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+sources:
+  - label: IDFC FIRST Bank
+    url: https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/comparing-rupay-credit-cards-with-visa-and-mastercard

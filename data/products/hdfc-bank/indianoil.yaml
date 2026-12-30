@@ -1,0 +1,6 @@
+name: IndianOil
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: dark

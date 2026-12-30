@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000"><defs><linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1586" y2="0"><stop offset="0.013" stop-color="#1d3056"/><stop offset="0.088" stop-color="#1d335c"/><stop offset="0.24" stop-color="#1b3967"/><stop offset="0.391" stop-color="#194072"/><stop offset="0.542" stop-color="#174980"/><stop offset="0.694" stop-color="#1a508c"/><stop offset="0.769" stop-color="#195595"/><stop offset="0.921" stop-color="#1c5da3"/><stop offset="1" stop-color="#1569af"/></linearGradient>
+<path id="cart" d="M-62-46h14l10 66M-46-36l94 16l-14 42l-74-6c-16 0-18 18-4 20h76M-42-14l84 10M-40 2l78 8M-36 46a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M12 50a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"/>
+<path id="clock" d="M-34 0a34 34 0 1 0 68 0a34 34 0 1 0 -68 0M-12 0l9 9L14-9"/>
+<path id="cocktail" d="M-34-44h68L0-4zM0-4v46M-20 44h40M-22-30h44M16 -36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"/>
+<path id="cake" d="M-34-4c-10-40 78-40 68 0zM-30-4l8 46h44l8-46M-10-4l4 46M10-4l-4 46M-7 -42a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/>
+<path id="ticket" d="M-50-24h100v48h-100zM-34-24v48M-40-24l0-14h100v44h-10M-4 0h30M8-14l8 14l-8 14"/>
+<path id="tent" d="M-60 50h120M0-32L-44 48M0-32L44 48M0-32v-22h16v10h-16M0 0L-16 48M0 0L16 48M-54 38l6 10M54 38l-6 10"/>
+<path id="basket" d="M-52-18h104v18h-104zM-40-18l10-22h60l10 22M-44 0l8 50h72l8-50M-20 12v26M0 12v26M20 12v26"/>
+<path id="card" d="M-56-34h112v68h-112zM-46-22h60M12-6h34M12 6h34M12 18h24M-44-8h40v30h-40zM-24-8v30M-44 4h40"/>
+<path id="cloche" d="M-52 13h104M-42 13a42 40 0 0 1 84 0M-6 -33a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"/>
+<path id="jacket" d="M-14-46l-28 12l-16 78l20 6l8-46v48h60v-48l8 46l20-6l-16-78l-28-12l-14 16zM0-30v82M8-12h6M8 6h6M8 24h6"/>
+<path id="tag" d="M0-48L-34-22v68h68v-68zM0-48v-12M-5 -30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M-24 12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0M-9 21L9 3M-10 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M6 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
+<path id="sign" d="M-54-14h108v52h-108zM-46-6h92v36h-92zM-34-14L0-50L34-14M-28 12h12M-6 12h12M16 12h12"/>
+<path id="hotdog" d="M-58-6c-8-22 12-24 24-24h68c14 0 30 4 24 24M-58 8c-6 20 8 24 24 24h68c16 0 30-4 24-24M-64 0c0-12 8-10 16-10h96c8 0 16-2 16 10s-8 10-16 10h-96c-8 0-16 2-16-10zM-44 4l12-7l12 7l12-7l12 7l12-7l12 7l14-7"/>
+<path id="camera" d="M-46-22h26l8-12h24l8 12h26v54h-92zM-32-22v54M-22-46l-6-10M0-46v-12M22-46l6-10M-11 5a19 19 0 1 0 38 0a19 19 0 1 0 -38 0M-3 5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"/>
+<path id="plate" d="M-29 0a29 29 0 1 0 58 0a29 29 0 1 0 -58 0M-21 0a21 21 0 1 0 42 0a21 21 0 1 0 -42 0M-54-20l12 18l10-5l-4-20M-40-2l24 40M36-44c14 8 20 20 26 36l-6 3z"/>
+<path id="table" d="M-32-18a32 6 0 1 0 64 0a32 6 0 1 0-64 0M0-12v42M-14 32h28M-48-36v68M-42 4h20v28M48-36v68M42 4h-20v28"/>
+<path id="hotel" d="M-52-24h104v68h-104zM-36-8h16v12h-16zM-8-8h16v12h-16zM20-8h16v12h-16zM-36 20h16v12h-16zM-8 20h16v12h-16zM20 20h16v12h-16zM-34-40h6M-18-46h6M-3-50h6M12-46h6M28-40h6"/>
+<path id="map" d="M-52-26l34-12l34 12l36-12v70l-36 12l-34-12l-34 12zM-36 22l16-14h16l14-16l18 6"/>
+<path id="hook" d="M-39 16a25 25 0 1 0 50 0a25 25 0 1 0 -50 0M-22 16l7 7l12-13M-3-10v-20a19 19 0 1 1 26 18c-8 4-8 8 0 12c10 4 14 10 14 18v24h-34"/>
+<path id="pizza" d="M-4-50l44 78c-26 20-60 22-84 8zM-38 24c22 12 46 10 70-6M-8 -14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M3 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-22 10a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"/>
+<path id="peaks" d="M-62 26L-18-42L14 26M-6-2L20-28L62 26M-34-18l10 8l8-10l12 10M-70 26c30 24 50-6 88 8"/>
+<path id="cup" d="M-28-38h56v13h-56zM-22-38l4-11h36l4 11M-24-25l7 72h34l7-72M-20 26h40M-14 0a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M-9-9L9 9M9-9L-9 9"/>
+<path id="moto" d="M-46-48h16l12 8M46-48h-16l-12 8M-20-40q20-24 40 0v18l-20 12l-20-12zM-20-22l-4 26l12 24M20-22l4 26l-12 24M-8 8q8-14 16 0v44q-8 10-16 0z"/>
+<path id="dress" d="M-18-54l4 14l14 8l14-8l4-14M-14-40l2 26c-20 14-40 34-46 66c40 10 76 10 116 0c-6-32-26-52-46-66l2-26M-12-14h24"/>
+<path id="truck" d="M-16-38h62v66h-14M12 28h-32M-42 28h-6v-32l16-20h16v44M-40-4h16v-14M38-16H0M10-26L0-16l10 10M-41 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M12 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"/>
+<path id="taco" d="M-52 22c-6-66 98-72 104 0zM-52 22c-14-4-10-18-2-18c-4-16 6-22 14-22c0-14 14-20 24-14c8-10 26-10 32 0c14-4 24 4 24 14c12 0 18 12 14 22M-30 20l6-12M-8 20l6-12M14 20l6-12"/>
+<path id="guitar" d="M-6 0c-10-14-30-4-26 12c-14 14-2 38 18 32c18 4 24-10 18-22c14-4 12-22-2-24zM0 0L44-46M44-58l12 12M-2 8L40-36M-15 18a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/>
+<path id="fries" d="M-28 0h56l-8 54h-40zM-26 0l-6-38h10l4 34l-2-46h11v44l2-50h11l-2 50l8-46h10l-6 48l10-34l9 3l-9 35M-13 26a13 13 0 1 0 26 0a13 13 0 1 0 -26 0"/>
+<path id="bag" d="M-34-20h68l6 62h-80zM-18-8v-20a18 18 0 0 1 36 0v20M-26 30h38"/>
+<path id="money" d="M-52-28h104v56h-104zM-44-20h88v40h-88zM-14 0a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M-34-6h12M-34 6h12M22-6h12M22 6h12M-40-28v-10h104v50h-12"/>
+<path id="tray" d="M-52-8h104v8h-104zM-42-8a42 40 0 0 1 84 0M-5 -52a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M-26 0l4 20l-22 14l14 28l20-12l-4-16l48-34M-14 0c6 12 24 12 30 0"/>
+<path id="burger" d="M-38-4c0-44 76-44 76 0zM-38 4h76M-38 14h76M-38 22h76c2 16-4 18-12 18h-52c-8 0-14-2-12-18zM0-37v-18h14v9h-14M-16-22h2M0-26h2M14-20h2"/>
+<path id="doc" d="M-34-40h56v84h-56zM-22-40v-10h56v84h-12M-22-24h32M-22-10h32M-22 4h32M-22 26h16"/>
+<path id="pass" d="M-34-46h68v92h-68zM-22 -8a22 22 0 1 0 44 0a22 22 0 1 0 -44 0M-22-8h44M0-30c-14 14-14 30 0 44c14-14 14-30 0-44M-18 30h36"/>
+<path id="balloon" d="M-10 26C-50-6-42-56 0-56S50-6 10 26zM-6 26c-16-34-16-60 6-82c22 22 22 48 6 82M-11 36h22v18h-22zM-10 26v10M10 26v10"/>
+<path id="pin" d="M0 18C-32-20-22-52 0-52S32-20 0 18zM-10 -28a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M-20 0h-10l-20 40h100l-20-40h-10M-22 34l12-10M2 20l20-6"/>
+<path id="beer" d="M-30-26l0 66h52v-66M22-10h12q12 0 12 14t-12 16h-12M-34-24c-12-20 8-28 16-20c8-14 24-12 28 0c20-6 24 16 14 20c-14 4-10 14-20 12c-6-14-22-12-38-12zM-16-4v28"/>
+<path id="shoe" d="M-50 12c6-12 30-14 44-32l10 6l26-6c18 0 20 16 18 34h-92c-6 0-8-2-6-2zM-48 18h96M-12-10l8 8M-2-16l8 8M-22-2l8 16"/>
+<path id="sack" d="M-44-46h88v92h-88zM22-46v92M30-46v92M-30-34v18a19 19 0 0 0 38 0v-18"/>
+<path id="plane" d="M0-62c-8 4-8 14-8 24L-54-2v12l46-12l3 40l-17 12v8l22-6l22 6v-8l-17-12l3-40l46 12V-2L8-38c0-10 0-20-8-24z"/>
+<path id="front" d="M-32-10l8-26h48l8 26M-38-10h76v28h-76zM-20-28h40v14h-40zM-30 20v16h12v-16M18 20v16h12v-16M-26 4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M18 4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M-16-38v-16h32v16"/>
+<path id="car" d="M-60 20v-22c4-12 16-10 24-14l14-18h42l22 20c18 2 20 8 20 34h-14M-20 20h32M-46 22a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M12 22a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M-24-14h48M0-32v18"/>
+<path id="case" d="M-46-28h92v68h-92zM-16-28v-14h32v14M-32-28v68M32-28v68M-12 6a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"/>
+<path id="badge" d="M0-46l10 9l13-4l5 12l13 2l-1 13l9 10l-9 10l1 13l-13 2l-5 12l-13-4l-10 9l-10-9l-13 4l-5-12l-13-2l1-13l-9-10l9-10l-1-13l13-2l5-12l13 4zM-9 9L9-9M-10 -7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M4 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
+<path id="trolley" d="M-44-58h18l2 96h64M-31 46a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M-20-40h42v32h-42M-20-8h56v44h-56M-20 14h56M8-8v44M0-40v14"/>
+<path id="volcano" d="M-44 32h88M-36 30L-12-6L10-6L36 30M-14 12l-6 16M0 8v8M14 12l4 14M-22-20c-18 2-18-16-4-16c4-10 20-6 18 4M12-18h18c8-2 6-14-4-12"/>
+<path id="phone" d="M-24-52h48q8 0 8 8v88q0 8-8 8h-48q-8 0-8-8v-88q0-8 8-8zM-24-40h48v66h-48zM-4 39a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+<path id="tower" d="M-38 46h78M-28 44v-22h18v22M-24 22v-36h20M-4 44v-60l36-28v88M4-10h22M4 2h22M4 14h22M4 26h22"/>
+<path id="shop" d="M-46-46h92l10 30h-112zM-56-16a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0a14 14 0 0 0 28 0M-28-46v30M0-46v30M28-46v30M-46-2v50h92v-50M-32 48v-34h24v34M4 14h28v20h-28zM-56 48h112"/>
+<path id="carton" d="M-6-24h44v76h-44zM-6-24l8-26h28l8 26M14-24v76M-52 28a24 24 0 1 0 48 0a24 24 0 1 0 -48 0M-28 4v-10"/>
+<path id="atm" d="M-34 10h-14v-40h96v40h-14M-30-14h60M-24-14v60h48v-60M-8-6v44M8-6v44"/></defs>
+<path fill="url(#blue)" d="M0 0h1586v1000H0z"/><g fill="none" stroke="#5f9fd0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".165">
+<use href="#cart" transform="translate(222 66) rotate(10)"/>
+<use href="#clock" transform="translate(356 53)"/>
+<use href="#cocktail" transform="translate(456 30) rotate(15)"/>
+<use href="#cake" transform="translate(557 76) rotate(10)"/>
+<use href="#ticket" transform="translate(663 58) rotate(-30)"/>
+<use href="#tent" transform="translate(764 30) rotate(-15) scale(.7)"/>
+<use href="#basket" transform="translate(774 119) rotate(10)"/>
+<use href="#card" transform="translate(71 96) rotate(-20) scale(.8)"/>
+<use href="#cloche" transform="translate(108 183)"/>
+<use href="#jacket" transform="translate(199 219) rotate(30)"/>
+<use href="#tag" transform="translate(318 172) rotate(15)"/>
+<use href="#sign" transform="translate(464 159) rotate(20)"/>
+<use href="#hotdog" transform="translate(580 174) rotate(-50)"/>
+<use href="#tent" transform="translate(668 174)"/>
+<use href="#camera" transform="translate(70 282) scale(.9)"/>
+<use href="#plate" transform="translate(182 319) scale(.95)"/>
+<use href="#table" transform="translate(307 298)"/>
+<use href="#hotel" transform="translate(419 257)"/>
+<use href="#map" transform="translate(562 299) rotate(12)"/>
+<use href="#hook" transform="translate(678 290)"/>
+<use href="#pizza" transform="translate(762 265) rotate(10)"/>
+<use href="#clock" transform="translate(759 356)"/>
+<use href="#peaks" transform="translate(93 371) scale(.95)"/>
+<use href="#cup" transform="translate(53 467) rotate(10)"/>
+<use href="#moto" transform="translate(434 404) rotate(28)"/>
+<use href="#dress" transform="translate(527 439) rotate(18)"/>
+<use href="#cocktail" transform="translate(651 404) rotate(18)"/>
+<use href="#truck" transform="translate(802 434) rotate(8)"/>
+<use href="#cup" transform="translate(252 10) rotate(12)"/>
+<use href="#taco" transform="translate(71 5) rotate(25) scale(.9)"/>
+<use href="#hotel" transform="translate(661 497) scale(.7)"/>
+<use href="#guitar" transform="translate(146 454) rotate(40) scale(.8)"/>
+<use href="#fries" transform="translate(841 15) rotate(25)"/>
+<use href="#bag" transform="translate(958 -10) rotate(-12)"/>
+<use href="#money" transform="translate(1084 43) rotate(-25)"/>
+<use href="#tray" transform="translate(1210 28)"/>
+<use href="#cup" transform="translate(1318 33) rotate(10)"/>
+<use href="#burger" transform="translate(1419 8)"/>
+<use href="#jacket" transform="translate(1522 61) rotate(40)"/>
+<use href="#doc" transform="translate(892 111) rotate(20)"/>
+<use href="#moto" transform="translate(977 115)"/>
+<use href="#plate" transform="translate(1041 183) scale(.95)"/>
+<use href="#table" transform="translate(1152 140)"/>
+<use href="#cart" transform="translate(1275 126) rotate(12)"/>
+<use href="#clock" transform="translate(1417 93)"/>
+<use href="#pass" transform="translate(836 217) rotate(35) scale(.85)"/>
+<use href="#balloon" transform="translate(937 227) rotate(22)"/>
+<use href="#hotdog" transform="translate(1041 290) rotate(-50)"/>
+<use href="#pin" transform="translate(1164 252)"/>
+<use href="#fries" transform="translate(1278 262) rotate(20)"/>
+<use href="#tag" transform="translate(1381 197) rotate(10)"/>
+<use href="#pizza" transform="translate(1482 194) rotate(25) scale(.9)"/>
+<use href="#clock" transform="translate(1454 270) scale(.8)"/>
+<use href="#hook" transform="translate(1543 262)"/>
+<use href="#beer" transform="translate(859 340) rotate(15)"/>
+<use href="#shoe" transform="translate(952 388) rotate(-20)"/>
+<use href="#jacket" transform="translate(1094 396) rotate(38)"/>
+<use href="#plate" transform="translate(1222 376) scale(.9)"/>
+<use href="#card" transform="translate(1369 338)"/>
+<use href="#sack" transform="translate(1492 366)"/>
+<use href="#pass" transform="translate(1308 456)"/>
+<use href="#plane" transform="translate(1442 449) rotate(65) scale(.9)"/>
+<use href="#front" transform="translate(1190 484)"/>
+<use href="#sack" transform="translate(1596 368)"/>
+<use href="#shoe" transform="translate(1573 161) rotate(-20)"/>
+<use href="#tray" transform="translate(126 561)"/>
+<use href="#clock" transform="translate(202 505) scale(.8)"/>
+<use href="#truck" transform="translate(275 550) scale(.95)"/>
+<use href="#plate" transform="translate(424 548) scale(1.1)"/>
+<use href="#tag" transform="translate(532 598) rotate(45) scale(.9)"/>
+<use href="#car" transform="translate(653 611)"/>
+<use href="#clock" transform="translate(759 646)"/>
+<use href="#sack" transform="translate(13 601)"/>
+<use href="#case" transform="translate(71 694) rotate(-28) scale(.9)"/>
+<use href="#hook" transform="translate(161 649) rotate(40) scale(.8)"/>
+<use href="#front" transform="translate(260 661)"/>
+<use href="#badge" transform="translate(354 665)"/>
+<use href="#jacket" transform="translate(492 709) rotate(-32)"/>
+<use href="#pin" transform="translate(615 717) scale(1.05)"/>
+<use href="#trolley" transform="translate(734 737)"/>
+<use href="#card" transform="translate(156 750) rotate(-25)"/>
+<use href="#taco" transform="translate(298 762) rotate(22) scale(.95)"/>
+<use href="#volcano" transform="translate(403 775)"/>
+<use href="#plane" transform="translate(504 818) rotate(45)"/>
+<use href="#truck" transform="translate(50 843)"/>
+<use href="#phone" transform="translate(189 883) rotate(52) scale(1.2)"/>
+<use href="#tower" transform="translate(323 866)"/>
+<use href="#pin" transform="translate(413 873) scale(.7)"/>
+<use href="#shop" transform="translate(653 853) rotate(-14)"/>
+<use href="#ticket" transform="translate(769 848) rotate(-30)"/>
+<use href="#dress" transform="translate(81 959)"/>
+<use href="#sign" transform="translate(353 951) rotate(35) scale(.8)"/>
+<use href="#fries" transform="translate(459 949) rotate(16)"/>
+<use href="#bag" transform="translate(565 946) rotate(-15)"/>
+<use href="#card" transform="translate(678 967) rotate(-22)"/>
+<use href="#burger" transform="translate(280 984)"/>
+<use href="#trolley" transform="translate(797 984)"/>
+<use href="#volcano" transform="translate(192 997) scale(.7)"/>
+<use href="#clock" transform="translate(-15 742) scale(.9)"/>
+<use href="#case" transform="translate(829 566) rotate(-12) scale(.85)"/>
+<use href="#phone" transform="translate(940 540) rotate(14)"/>
+<use href="#tent" transform="translate(1061 530) scale(.85)"/>
+<use href="#shoe" transform="translate(1174 591)"/>
+<use href="#balloon" transform="translate(1278 598) rotate(-22)"/>
+<use href="#front" transform="translate(1379 545) scale(1.1)"/>
+<use href="#cake" transform="translate(1535 543) rotate(8)"/>
+<use href="#camera" transform="translate(920 649) rotate(16)"/>
+<use href="#sign" transform="translate(1038 684) rotate(22)"/>
+<use href="#cloche" transform="translate(1149 661) rotate(18)"/>
+<use href="#clock" transform="translate(1280 717)"/>
+<use href="#phone" transform="translate(825 724)"/>
+<use href="#plane" transform="translate(920 742) rotate(35) scale(.8)"/>
+<use href="#cart" transform="translate(1053 777) rotate(5)"/>
+<use href="#carton" transform="translate(1177 762) rotate(25)"/>
+<use href="#cup" transform="translate(1404 730) rotate(-22)"/>
+<use href="#bag" transform="translate(1500 717) rotate(-12)"/>
+<use href="#camera" transform="translate(1475 621)"/>
+<use href="#car" transform="translate(910 828) scale(.9)"/>
+<use href="#sign" transform="translate(867 914) rotate(20)"/>
+<use href="#tray" transform="translate(1013 904)"/>
+<use href="#cup" transform="translate(1152 878) rotate(8)"/>
+<use href="#burger" transform="translate(1251 848)"/>
+<use href="#sign" transform="translate(1326 805) rotate(32) scale(.8)"/>
+<use href="#plate" transform="translate(1437 823) scale(.95)"/>
+<use href="#guitar" transform="translate(1543 813)"/>
+<use href="#basket" transform="translate(1356 924) rotate(8)"/>
+<use href="#doc" transform="translate(1475 916) rotate(20)"/>
+<use href="#cart" transform="translate(1119 977) rotate(5)"/>
+<use href="#atm" transform="translate(1240 956)"/>
+<use href="#cocktail" transform="translate(1558 919) rotate(20)"/>
+<use href="#plane" transform="translate(1588 666) rotate(65) scale(.8)"/>
+<use href="#money" transform="translate(922 999) rotate(25) scale(.8)"/>
+<use href="#camera" transform="translate(1003 1004) scale(.8)"/>
+<use href="#basket" transform="translate(312 418) rotate(-10)"/>
+<use href="#pizza" transform="translate(222 408) rotate(-15) scale(0.75)"/>
+<use href="#bag" transform="translate(744 532) rotate(10) scale(0.85)"/>
+<use href="#cake" transform="translate(592 540) rotate(-10) scale(0.65)"/>
+<use href="#cake" transform="translate(896 462) rotate(12) scale(0.75)"/>
+<use href="#cocktail" transform="translate(1006 462) rotate(-10) scale(0.7)"/>
+<use href="#bag" transform="translate(1012 618) rotate(-8) scale(0.6)"/>
+<use href="#beer" transform="translate(1366 642) rotate(-12) scale(0.8)"/>
+<use href="#tag" transform="translate(1530 455) rotate(12) scale(0.65)"/>
+</g></svg>

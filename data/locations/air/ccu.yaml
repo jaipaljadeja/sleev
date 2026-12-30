@@ -1,0 +1,62 @@
+code: CCU
+name: Netaji Subhas Chandra Bose International Airport
+city: Kolkata
+country: IN
+lounges:
+  - id: air/ccu/travel-club-annex-dom
+    name: Travel Club Annex
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/ccu/travel-club-annex-intl
+    name: Travel Club Annex
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/ccu/travel-club-dom
+    name: Travel Club
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/ccu/travel-club-intl
+    name: Travel Club
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25

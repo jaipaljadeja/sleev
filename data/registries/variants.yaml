@@ -1,0 +1,24 @@
+- id: diners-club/black
+  name: Black
+  network: diners-club
+- id: mastercard/platinum
+  name: Platinum
+  network: mastercard
+- id: mastercard/world
+  name: World
+  network: mastercard
+- id: mastercard/world-elite
+  name: World Elite
+  network: mastercard
+- id: rupay/select
+  name: Select
+  network: rupay
+- id: visa/infinite
+  name: Infinite
+  network: visa
+- id: visa/platinum
+  name: Platinum
+  network: visa
+- id: visa/signature
+  name: Signature
+  network: visa

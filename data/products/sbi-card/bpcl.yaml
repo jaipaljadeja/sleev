@@ -1,0 +1,6 @@
+name: BPCL
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light

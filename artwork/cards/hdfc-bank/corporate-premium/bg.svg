@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="818" cy="508" r="735">
+      <stop offset="0" stop-color="#625e5f" />
+      <stop offset="0.22" stop-color="#4f4d4e" />
+      <stop offset="0.46" stop-color="#3d3b3c" />
+      <stop offset="0.7" stop-color="#2d2d2c" />
+      <stop offset="0.95" stop-color="#1e1e1c" />
+    </radialGradient>
+    <path id="emblem" d="M10-100H100V-10H64V-64H10zM-10-100V-64H-64V-10H-100V-100zM10 100V64H64V10H100V100zM-10 100H-100V10H-64V64H-10zM-31-31H31V31H-31z" />
+  </defs>
+  <path fill="url(#glow)" d="M0 0h1586v1000H0z" />
+  <use href="#emblem" transform="translate(765 229) scale(0.93)" fill="#454344" />
+  <use href="#emblem" transform="translate(692 306) scale(1.31)" fill="#4b4a48" />
+  <use href="#emblem" transform="translate(570 433) scale(2.13)" fill="#555452" />
+  <path fill="#6f6f6f" d="M62 300H350V424H175V605H62zM414 300H704V605H588V424H414zM62 656H175V839H350V961H62zM704 656V961H414V839H588V656zM283 532H483V734H283z" />
+</svg>

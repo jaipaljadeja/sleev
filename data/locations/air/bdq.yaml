@@ -1,0 +1,24 @@
+code: BDQ
+name: Vadodara Airport
+city: Vadodara
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/bdq/premium-lounge-t1-dom
+    name: Premium Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25

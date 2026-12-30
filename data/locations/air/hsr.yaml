@@ -1,0 +1,12 @@
+code: HSR
+name: Rajkot International Airport (Hirasar)
+city: Rajkot
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/hsr/waiting-lounge
+    name: Executive Lounge
+    terminal: T1
+    area: domestic

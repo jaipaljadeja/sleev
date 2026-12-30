@@ -1,0 +1,27 @@
+code: JAI
+name: Jaipur International Airport
+city: Jaipur
+country: IN
+terminals:
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/jai/adani-lounge-t2-dom
+    name: Adani Lounge
+    terminal: T2
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/jai/primus
+    name: Primus Lounge
+    terminal: T2
+    area: domestic

@@ -1,0 +1,40 @@
+name: TVS Credit Gold
+type: credit-card
+issuer: rbl-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+      coverage:
+        set: rbl-bank/credit-cards
+      note: Spend ₹75,000 in a quarter for a second visit.
+    sources:
+      - label: RBL Bank lounge access
+        url: https://webassets.rbl.bank.in/document/credit-cards/tnc-rbl-bank-tvs-gold-credit-card.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "100000"
+          currency: INR
+      program: priority-pass
+    sources:
+      - label: RBL Bank lounge access
+        url: https://webassets.rbl.bank.in/document/credit-cards/tnc-rbl-bank-tvs-gold-credit-card.pdf
+    verifiedAt: 2026-12-25

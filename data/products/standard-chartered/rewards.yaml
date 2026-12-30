@@ -1,0 +1,20 @@
+name: Rewards
+type: credit-card
+issuer: standard-chartered
+networks:
+  - network: mastercard
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://www.sc.bank.in/credit-cards/rewards-credit-card/
+    verifiedAt: 2026-12-25

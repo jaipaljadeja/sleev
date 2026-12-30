@@ -1,0 +1,30 @@
+name: Platinum Travel
+type: credit-card
+issuer: american-express
+designs:
+  - id: bg
+    text: dark
+networks:
+  - network: american-express
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "100000"
+          currency: INR
+          window: previous-quarter
+    sources:
+      - label: American Express lounge access
+        url: https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/
+    verifiedAt: 2026-12-25
+sources:
+  - label: American Express
+    url: https://www.americanexpress.com/in/credit-cards/all-cards/
+verifiedAt: 2026-12-25

@@ -1,0 +1,16 @@
+name: Shaurya Select
+type: credit-card
+issuer: sbi-card
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/shaurya-select-sbi-card.html
+    verifiedAt: 2026-12-25

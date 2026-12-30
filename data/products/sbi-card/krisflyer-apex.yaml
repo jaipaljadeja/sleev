@@ -1,0 +1,35 @@
+name: KrisFlyer Apex
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card-apex.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 8
+        period: year
+      conditions:
+        holder: primary
+      program: priority-pass
+      note: At most 2 a quarter. Lounges outside India only.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card-apex.html

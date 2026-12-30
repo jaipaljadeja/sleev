@@ -1,0 +1,80 @@
+name: Horizon
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+    variant: mastercard/world
+  - network: visa
+    variant: visa/infinite
+fees:
+  joining:
+    amount: "3000"
+    currency: INR
+  annual:
+    amount: "3000"
+    currency: INR
+  note: Plus GST.
+  sources:
+    - label: Axis Bank fees
+      url: https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    networks:
+      - mastercard
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 6
+        period: quarter
+      coverage:
+        set: axis-bank/set-b
+        except:
+          - air/blr/080-lounge-east-t1-dom
+        lounges:
+          - air/blr/080-lounge-west-1-t1-dom
+          - air/blr/080-lounge-west-2-t1-dom
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: Domestic Lounges
+    networks:
+      - visa
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 8
+        period: quarter
+      coverage:
+        set: axis-bank/set-b
+        except:
+          - air/blr/080-lounge-east-t1-dom
+        lounges:
+          - air/blr/080-lounge-west-1-t1-dom
+          - air/blr/080-lounge-west-2-t1-dom
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary
+    sources:
+      - label: Axis Bank lounge access
+        url: https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-horizon-credit-card.pdf?sfvrsn=5f8724c2_10
+    verifiedAt: 2026-12-25

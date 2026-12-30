@@ -1,0 +1,16 @@
+name: Selfe
+type: credit-card
+issuer: equitas-small-finance-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+    sources:
+      - label: Equitas Small Finance Bank lounge access
+        url: https://equitas.bank.in/strapi-dev/uploads/4_Selfe_Terms_and_Conditions_Selfe_Credit_Card_08_July_2026_4197cd91ea_0738854676.pdf
+    verifiedAt: 2026-12-25

@@ -1,0 +1,44 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm test
+
+      - name: Editor schemas are up to date
+        run: |
+          pnpm run schema
+          git diff --exit-code schema || { echo "::error::Run pnpm run schema and commit the result"; exit 1; }
+
+      - name: Compare with the last release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          latest=$(gh release list --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName // ""')
+          if [ -z "$latest" ]; then echo "No release yet." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          gh release download "$latest" --pattern catalogue.json --dir last
+          pnpm -s run compare last/catalogue.json | tee -a "$GITHUB_STEP_SUMMARY"

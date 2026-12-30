@@ -1,0 +1,21 @@
+name: IndianOil
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+  - network: visa
+fees:
+  joining:
+    amount: "500"
+    currency: INR
+  annual:
+    amount: "500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹3.5 lakh in a year.
+  sources:
+    - label: Axis Bank fees
+      url: https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-iocl-credit-card.pdf
+  verifiedAt: 2026-12-25

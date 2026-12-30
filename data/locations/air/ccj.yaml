@@ -1,0 +1,20 @@
+code: CCJ
+name: Calicut International Airport
+city: Kozhikode
+country: IN
+lounges:
+  - id: air/ccj/bird-lounge-intl
+    name: Bird Lounge
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25

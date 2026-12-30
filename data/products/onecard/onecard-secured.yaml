@@ -1,0 +1,6 @@
+name: OneCard Secured
+type: credit-card
+issuer: onecard
+networks:
+  - network: visa
+notes: Not found on the bank’s website, so this card may be old or have another name.

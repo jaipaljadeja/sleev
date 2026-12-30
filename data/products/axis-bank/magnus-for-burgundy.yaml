@@ -1,0 +1,51 @@
+name: Magnus for Burgundy
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+    variant: visa/infinite
+fees:
+  joining:
+    amount: "30000"
+    currency: INR
+  annual:
+    amount: "30000"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹30 lakh in a year. Goes up to ₹40,000 from 1 July 2027.
+  sources:
+    - label: Axis Bank fees
+      url: https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-3-months
+    sources:
+      - label: Axis Bank Magnus for Burgundy questions
+        url: https://www.axis.bank.in/docs/default-source/magnus-card/magnus-credit-card-for-burgundy-faq.pdf?sfvrsn=d76d649c_3
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+      program: priority-pass
+    sources:
+      - label: Axis Bank lounge access
+        url: https://www.axis.bank.in/docs/default-source/magnus-card/magnus-credit-card-for-burgundy-faq.pdf?sfvrsn=d76d649c_3
+    verifiedAt: 2026-12-25

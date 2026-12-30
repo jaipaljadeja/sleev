@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+<defs>
+    <linearGradient id="outer" gradientUnits="userSpaceOnUse" x1="320" y1="554" x2="450" y2="779">
+      <stop offset="0" stop-color="#7a32a2" />
+      <stop offset="0.081" stop-color="#7b43b0" />
+      <stop offset="0.223" stop-color="#6f63bc" />
+      <stop offset="0.423" stop-color="#6777c9" />
+      <stop offset="0.608" stop-color="#578cd4" />
+      <stop offset="0.769" stop-color="#419fe0" />
+      <stop offset="1" stop-color="#1cb0ec" />
+    </linearGradient>
+    <linearGradient id="inner" gradientUnits="userSpaceOnUse" x1="365" y1="632" x2="485" y2="840">
+      <stop offset="0" stop-color="#7d5fb6" />
+      <stop offset="0.179" stop-color="#7674c5" />
+      <stop offset="0.45" stop-color="#658fda" />
+      <stop offset="0.688" stop-color="#529de2" />
+      <stop offset="0.854" stop-color="#3ba5e8" />
+      <stop offset="1" stop-color="#24b0ee" />
+    </linearGradient>
+  </defs>
+  <path fill="#091823" d="M0 0h1586v1000H0z" />
+  <g fill="none" stroke-width="12">
+    <path stroke="url(#outer)" d="M715 315H1183Q1201 315 1201 333V374Q1201 431 1152 431H1042C1055 455 1060 485 1060 519C1060 620 990 688 879 688H715V735Q715 774 672 774H644Q626 774 626 756V466L444 652Q425 668 415 646L398 588Q388 550 417 523L626 343V264Q626 224 668 224H697Q715 224 715 242z" />
+    <path stroke="url(#inner)" d="M715 431H951C960 455 965 485 963 519Q956 572 879 572H715z" />
+  </g>
+</svg>

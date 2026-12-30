@@ -1,0 +1,11 @@
+code: UDR
+name: Maharana Pratap Airport
+city: Udaipur
+country: IN
+lounges:
+  - id: air/udr/golden-chariot
+    name: Golden Chariot Lounge
+    area: domestic
+  - id: air/udr/travel-club
+    name: Travel Club Lounge
+    area: domestic

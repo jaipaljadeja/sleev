@@ -1,0 +1,18 @@
+name: Infinite
+type: credit-card
+issuer: kotak-mahindra-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        holder: primary
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/wealth-management-infinite-credit-card.html
+    verifiedAt: 2026-12-25

@@ -1,0 +1,17 @@
+name: Altura Plus
+type: credit-card
+issuer: au-small-finance-bank
+networks:
+  - network: visa
+fees:
+  joining:
+    amount: "499"
+    currency: INR
+  annual:
+    amount: "499"
+    currency: INR
+  note: Plus GST. No first-year fee if you spend ₹20,000 in 90 days, and no renewal fee if you spend ₹80,000 in a year.
+  sources:
+    - label: AU Small Finance Bank fees
+      url: https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf
+  verifiedAt: 2026-12-25

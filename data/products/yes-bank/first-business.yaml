@@ -1,0 +1,39 @@
+name: First Business
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "75000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: yes-bank/credit-cards
+    sources:
+      - label: YES Bank domestic lounge rules
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT23CDBE6F27E4444AA0A336DDB2885343/native/ybl_yes_bank_domestic_lounge_access.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      conditions:
+        holder: primary
+      note: Priority Pass on Visa and Mastercard, LoungeKey on RuPay. Turn on international online payments first.
+    sources:
+      - label: YES Bank international lounge rules
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTC90AD7CBA89846138A890279239DBE36/native/yes_bank_international_lounge_program.pdf
+    verifiedAt: 2026-12-25

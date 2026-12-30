@@ -1,0 +1,33 @@
+name: Traverse
+type: credit-card
+issuer: au-small-finance-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      conditions:
+        holder: primary
+      coverage:
+        set: au-small-finance-bank/au-credit-card
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: AU Small Finance Bank lounge terms
+        url: https://www.au.bank.in/pdf/zenith-plus-credit-card/au-small-finance-bank-cc-airport-lounge-terms-conditions.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary
+      program: priority-pass
+    sources:
+      - label: AU Small Finance Bank lounge access
+        url: https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf
+    verifiedAt: 2026-12-25

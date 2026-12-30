@@ -1,0 +1,35 @@
+name: Bajaj Finserv SuperCard
+type: credit-card
+issuer: dbs-bank
+status: discontinued
+discontinuedOn: 2026-08-01
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      coverage:
+        set: dbs-bank/credit-cards
+        except:
+          - air/blr/080-lounge-t2-dom
+          - air/blr/080-international-lounge-t2-intl
+          - air/bom/loyalty-lounge-t2-intl
+      note: 1 visit a quarter on 5X Plus and 7X, 2 on 7X Plus, 10X and 10X Plus. The bank’s terms only run to 31 August 2025, so ask if this still applies.
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      program: loungekey
+      note: 2 visits a year, only on 10X Plus. The bank’s terms only run to 14 April 2025, so ask if this still applies.
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25

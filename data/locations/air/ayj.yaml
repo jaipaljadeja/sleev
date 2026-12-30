@@ -1,0 +1,20 @@
+code: AYJ
+name: Maharishi Valmiki International Airport
+city: Ayodhya
+country: IN
+lounges:
+  - id: air/ayj/kailash-parbat-dom
+    name: Kailash Parbat
+    area: domestic
+    hours: 09:00–17:00
+    status: open
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

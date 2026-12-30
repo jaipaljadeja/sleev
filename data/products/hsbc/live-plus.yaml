@@ -1,0 +1,51 @@
+name: Live+
+type: credit-card
+issuer: hsbc
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+    variant: visa/platinum
+fees:
+  joining:
+    amount: "999"
+    currency: INR
+  annual:
+    amount: "999"
+    currency: INR
+  note: Plus GST. No annual fee if you spend ₹2 lakh in a year.
+  sources:
+    - label: HSBC fees
+      url: https://www.hsbc.bank.in/credit-cards/products/live-plus/
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: year
+      note: One visit every 6 months.
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/live-plus/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: year
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/live-plus/
+    verifiedAt: 2026-12-25
+sources:
+  - label: HSBC
+    url: https://www.hsbc.bank.in/credit-cards/products/live-plus/
+verifiedAt: 2026-12-25

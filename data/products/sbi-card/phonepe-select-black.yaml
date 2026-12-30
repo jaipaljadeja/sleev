@@ -1,0 +1,34 @@
+name: PhonePe Select Black
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+  - network: visa
+fees:
+  joining:
+    amount: "1499"
+    currency: INR
+  annual:
+    amount: "1499"
+    currency: INR
+  note: Plus GST. No annual fee if you spend ₹3 lakh or more in a year.
+  sources:
+    - label: SBI Card fees
+      url: https://www.sbicard.com/en/most-important-terms-and-conditions.page
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html
+    verifiedAt: 2026-12-25

@@ -1,0 +1,13 @@
+code: IXL
+name: Kushok Bakula Rimpochee Airport
+city: Leh
+country: IN
+lounges:
+  - id: air/ixl/uttham-lounge-dom
+    name: Uttham Lounge
+    area: domestic
+    status: open
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25

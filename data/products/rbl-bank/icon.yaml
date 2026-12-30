@@ -1,0 +1,24 @@
+name: Icon
+type: credit-card
+issuer: rbl-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "35000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: rbl-bank/credit-cards
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/icon-credit-card
+    verifiedAt: 2026-12-25

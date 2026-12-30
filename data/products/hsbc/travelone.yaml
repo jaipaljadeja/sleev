@@ -1,0 +1,50 @@
+name: TravelOne
+type: credit-card
+issuer: hsbc
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+    variant: mastercard/world-elite
+fees:
+  joining:
+    amount: "4999"
+    currency: INR
+  annual:
+    amount: "4999"
+    currency: INR
+  note: Plus GST. No annual fee if you spend over ₹8 lakh in a year.
+  sources:
+    - label: HSBC fees
+      url: https://www.hsbc.bank.in/credit-cards/products/travelone/
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 6
+        period: year
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/travelone/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/travelone/
+    verifiedAt: 2026-12-25
+sources:
+  - label: HSBC
+    url: https://www.hsbc.bank.in/credit-cards/products/travelone/
+verifiedAt: 2026-12-25

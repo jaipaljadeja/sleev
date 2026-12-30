@@ -1,0 +1,61 @@
+name: Regalia Gold
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+  - network: visa
+    variant: visa/signature
+fees:
+  joining:
+    amount: "2500"
+    currency: INR
+  annual:
+    amount: "2500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹4 lakh in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 3
+        period: quarter
+      conditions:
+        spend:
+          amount: "60000"
+          currency: INR
+          window: previous-quarter
+        holder: primary-and-addon
+      coverage:
+        set: hdfc-bank/hdfc-regalia-gold
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank
+    url: https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card

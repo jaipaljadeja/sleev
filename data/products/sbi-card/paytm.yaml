@@ -1,0 +1,6 @@
+name: Paytm
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: dark

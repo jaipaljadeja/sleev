@@ -1,0 +1,25 @@
+name: BPCL Octane
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      coverage:
+        set: sbi-card/set-a
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html
+    verifiedAt: 2026-12-25

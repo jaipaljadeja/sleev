@@ -1,0 +1,8 @@
+name: HPCL Coral
+type: credit-card
+issuer: icici-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa

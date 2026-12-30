@@ -1,0 +1,13 @@
+name: AI Inside
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: none
+      where: domestic
+    sources:
+      - label: YES Bank credit card terms, December 2026
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf
+    verifiedAt: 2026-12-25

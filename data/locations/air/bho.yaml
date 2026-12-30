@@ -1,0 +1,25 @@
+code: BHO
+name: Raja Bhoj Airport
+city: Bhopal
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/bho/primus-lounge-t1-dom
+    name: Primus Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

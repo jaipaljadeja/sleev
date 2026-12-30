@@ -1,0 +1,6 @@
+name: IRCTC Premier
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light

@@ -1,0 +1,31 @@
+name: Platinum
+type: credit-card
+issuer: american-express
+networks:
+  - network: american-express
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      note: The bank doesn’t say how many visits are free.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: American Express Platinum Card
+        url: https://www.americanexpress.com/in/charge-cards/platinum-card/
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      program: priority-pass
+      note: Priority Pass lounges outside India. The bank doesn’t say how many visits are free.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: American Express Priority Pass
+        url: https://www.americanexpress.com/in/benefits/the-platinum-card/priority-pass.html
+sources:
+  - label: American Express
+    url: https://www.americanexpress.com/in/credit-cards/all-cards/
+verifiedAt: 2026-12-25

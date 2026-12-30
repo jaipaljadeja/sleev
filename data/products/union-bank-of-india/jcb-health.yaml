@@ -1,0 +1,30 @@
+name: JCB Health
+type: credit-card
+issuer: union-bank-of-india
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Union Bank of India lounge access
+        url: https://www.unionbankofindia.bank.in/en/details/union-jcb-health-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+    sources:
+      - label: Union Bank of India lounge access
+        url: https://www.unionbankofindia.bank.in/en/details/union-jcb-health-credit-card
+    verifiedAt: 2026-12-25

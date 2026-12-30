@@ -1,0 +1,34 @@
+name: Pioneer Private
+type: credit-card
+issuer: indusind-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: indusind-bank/premium
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-private.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      guests:
+        visits: 12
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-private.html
+    verifiedAt: 2026-12-25

@@ -1,0 +1,24 @@
+code: VNS
+name: Lal Bahadur Shastri Airport
+city: Varanasi
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/vns/take-off-bar-and-lounge-t1-dom
+    name: Take off Bar and Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

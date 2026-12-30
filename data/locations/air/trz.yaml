@@ -1,0 +1,55 @@
+code: TRZ
+name: Tiruchirappalli International Airport
+city: Tiruchirappalli
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/trz/o-vetra-t1-dom
+    name: O'Vetra
+    terminal: T1
+    area: domestic
+    status: open
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/trz/o-vetra-t1-intl
+    name: O'Vetra
+    terminal: T1
+    area: international
+    hours: 24 Hours
+    status: open
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/trz/tirchy-lounge-t1-dom
+    name: Tirchy Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    sources:
+      - label: RBL Bank lounge list
+        url: https://webassets.rbl.bank.in/document/credit-cards/mastercard-visa-india-lounge-program-lounge-list.pdf
+    verifiedAt: 2026-12-25
+  - id: air/trz/tirchy-lounge-t1-intl
+    name: Tirchy Lounge
+    terminal: T1
+    area: international
+    status: open
+    operator: tfs
+    sources:
+      - label: RBL Bank lounge list
+        url: https://webassets.rbl.bank.in/document/credit-cards/mastercard-visa-india-lounge-program-lounge-list.pdf
+    verifiedAt: 2026-12-25

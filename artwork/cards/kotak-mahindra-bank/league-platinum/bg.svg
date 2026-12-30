@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1518.7" y2="1093.5">
+      <stop offset="0" stop-color="#010101" />
+      <stop offset="0.056" stop-color="#000000" />
+      <stop offset="0.111" stop-color="#000000" />
+      <stop offset="0.167" stop-color="#010101" />
+      <stop offset="0.222" stop-color="#050404" />
+      <stop offset="0.278" stop-color="#0c0e0e" />
+      <stop offset="0.333" stop-color="#161f1c" />
+      <stop offset="0.389" stop-color="#2d3633" />
+      <stop offset="0.444" stop-color="#464e48" />
+      <stop offset="0.5" stop-color="#686e64" />
+      <stop offset="0.556" stop-color="#717569" />
+      <stop offset="0.611" stop-color="#676d64" />
+      <stop offset="0.667" stop-color="#49514c" />
+      <stop offset="0.722" stop-color="#1c2623" />
+      <stop offset="0.778" stop-color="#0e1210" />
+      <stop offset="0.833" stop-color="#090909" />
+      <stop offset="0.889" stop-color="#040404" />
+      <stop offset="0.944" stop-color="#000100" />
+      <stop offset="1" stop-color="#000000" />
+    </linearGradient>
+    <radialGradient id="g0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(367 967) rotate(164) scale(500 420)">
+      <stop offset="0" stop-color="#3d4744" stop-opacity="0.103" />
+      <stop offset="0.2" stop-color="#3d4744" stop-opacity="0.093" />
+      <stop offset="0.4" stop-color="#3d4744" stop-opacity="0.066" />
+      <stop offset="0.6" stop-color="#3d4744" stop-opacity="0.035" />
+      <stop offset="0.8" stop-color="#3d4744" stop-opacity="0.01" />
+      <stop offset="1" stop-color="#3d4744" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(1261 180) rotate(88) scale(189 374)">
+      <stop offset="0" stop-color="#939689" stop-opacity="0.178" />
+      <stop offset="0.2" stop-color="#939689" stop-opacity="0.16" />
+      <stop offset="0.4" stop-color="#939689" stop-opacity="0.114" />
+      <stop offset="0.6" stop-color="#939689" stop-opacity="0.061" />
+      <stop offset="0.8" stop-color="#939689" stop-opacity="0.018" />
+      <stop offset="1" stop-color="#939689" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(569 140) rotate(43) scale(252 484)">
+      <stop offset="0" stop-color="#030505" stop-opacity="0.192" />
+      <stop offset="0.2" stop-color="#030505" stop-opacity="0.173" />
+      <stop offset="0.4" stop-color="#030505" stop-opacity="0.123" />
+      <stop offset="0.6" stop-color="#030505" stop-opacity="0.065" />
+      <stop offset="0.8" stop-color="#030505" stop-opacity="0.019" />
+      <stop offset="1" stop-color="#030505" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(1155 896) rotate(25) scale(251 499)">
+      <stop offset="0" stop-color="#151b18" stop-opacity="0.188" />
+      <stop offset="0.2" stop-color="#151b18" stop-opacity="0.169" />
+      <stop offset="0.4" stop-color="#151b18" stop-opacity="0.121" />
+      <stop offset="0.6" stop-color="#151b18" stop-opacity="0.064" />
+      <stop offset="0.8" stop-color="#151b18" stop-opacity="0.019" />
+      <stop offset="1" stop-color="#151b18" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1586v1000H0z" />
+  <path fill="url(#g0)" d="M0 0h1586v1000H0z" />
+  <path fill="url(#g1)" d="M0 0h1586v1000H0z" />
+  <path fill="url(#g2)" d="M0 0h1586v1000H0z" />
+  <path fill="url(#g3)" d="M0 0h1586v1000H0z" />
+  <path stroke="#020403" stroke-opacity="0.72" stroke-width="5.5" d="M0 28H1586M0 55H1586M0 81.9H1586M0 108.9H1586M0 135.8H1586M0 162.8H1586M0 189.8H1586M0 216.7H1586M0 243.7H1586M0 270.6H1586M0 297.6H1586M0 324.6H1586M0 351.5H1586M0 378.5H1586M0 405.4H1586M0 432.4H1586M0 459.4H1586M0 486.3H1586M0 513.3H1586M0 540.2H1586M0 567.2H1586M0 594.2H1586M0 621.1H1586M0 648.1H1586M0 675H1586M0 702H1586M0 729H1586M0 755.9H1586M0 782.9H1586M0 809.8H1586M0 836.8H1586M0 863.8H1586M0 890.7H1586M0 917.7H1586M0 944.6H1586M0 971.6H1586M0 998.6H1586" />
+</svg>

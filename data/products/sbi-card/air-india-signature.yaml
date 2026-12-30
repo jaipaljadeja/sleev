@@ -1,0 +1,16 @@
+name: Air India Signature
+type: credit-card
+issuer: sbi-card
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html
+    verifiedAt: 2026-12-25

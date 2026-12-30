@@ -1,0 +1,39 @@
+name: Reliance Prime
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: dark
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      coverage:
+        set: sbi-card/set-b
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary
+      program: priority-pass
+      note: At most 2 a quarter. Lounges outside India only.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html

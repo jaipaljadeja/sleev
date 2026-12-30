@@ -1,0 +1,46 @@
+name: FIRST Select
+type: credit-card
+issuer: idfc-first-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: Railway Lounges
+    loungeAccess:
+      state: known
+      where: railway
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+sources:
+  - label: IDFC FIRST Bank
+    url: https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC_Document_Customer.pdf

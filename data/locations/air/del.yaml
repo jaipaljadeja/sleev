@@ -1,0 +1,153 @@
+code: DEL
+name: Indira Gandhi International Airport
+city: Delhi
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+  - code: T3
+    name: Terminal 3
+lounges:
+  - id: air/del/centurion-lounge-t1-dom
+    name: The Centurion Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    sources:
+      - label: American Express
+        url: https://www.americanexpress.com/en-us/newsroom/global-news/american-express-opens-centurion-lounge-at-terminal-1--new-delhi/
+    verifiedAt: 2026-12-25
+    note: For American Express Platinum and Centurion cards.
+  - id: air/del/domestic-lounge-t3-dom
+    name: Domestic Lounge
+    terminal: T3
+    area: domestic
+    hours: 24 hours
+    status: open
+    accepts:
+      programs:
+        - priority-pass
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del14-domestic-lounge-new-delhi-t3
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-lounge-arrivals-t3-dom
+    name: Encalm Lounge (Arrivals)
+    terminal: T3
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-lounge-t1-dom
+    name: Encalm Lounge
+    terminal: T1
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-lounge-t2-dom
+    name: Encalm Lounge
+    terminal: T2
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-lounge-t3-dom
+    name: Encalm Lounge
+    terminal: T3
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-lounge-t3-intl
+    name: Encalm Lounge
+    terminal: T3
+    area: international
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-priv-t1-dom
+    name: Encalm Privé
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - mastercard
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - id: air/del/encalm-xenia-t3-intl
+    name: Encalm Xenia
+    terminal: T3
+    area: international
+    status: open
+    operator: encalm
+  - id: air/del/maharaja-lounge-t3-intl
+    name: Air India Maharaja Lounge
+    terminal: T3
+    area: international
+    status: open
+    sources:
+      - label: Tata newsroom
+        url: https://www.tata.com/newsroom/business/air-india-maharaja-lounge-delhi-international-airport
+    verifiedAt: 2026-12-25
+    note: For business class and airline status passengers.
+  - id: air/del/rupay-exclusive
+    name: RuPay Exclusive Lounge
+    terminal: T3
+    area: domestic

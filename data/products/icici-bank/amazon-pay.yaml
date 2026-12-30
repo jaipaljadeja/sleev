@@ -1,0 +1,24 @@
+name: Amazon Pay
+type: credit-card
+issuer: icici-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+    variant: visa/platinum
+fees:
+  joining:
+    amount: "0"
+    currency: INR
+  annual:
+    amount: "0"
+    currency: INR
+  sources:
+    - label: ICICI Bank fees
+      url: https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs
+  verifiedAt: 2026-12-25
+sources:
+  - label: ICICI Bank
+    url: https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs
+verifiedAt: 2026-12-25

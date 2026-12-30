@@ -1,0 +1,37 @@
+name: Elite Advantage
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      conditions:
+        holder: primary
+      program: priority-pass
+      note: At most 2 a quarter. Lounges outside India only.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html

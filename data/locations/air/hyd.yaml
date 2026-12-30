@@ -1,0 +1,58 @@
+code: HYD
+name: Rajiv Gandhi International Airport
+city: Hyderabad
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/hyd/air-india-dom
+    name: Air India Maharajah Lounge
+    terminal: T1
+    area: domestic
+  - id: air/hyd/encalm-lounge-t1-dom
+    name: Encalm Lounge
+    terminal: T1
+    area: domestic
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/hyd/encalm-lounge-t1-intl
+    name: Encalm Lounge
+    terminal: T1
+    area: international
+    hours: 24 Hours
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/hyd/encalm-prive-intl
+    name: Encalm Privé
+    area: international
+    status: open
+    sources:
+      - label: Encalm
+        url: https://encalm.com/services/encalmprivehyd
+    verifiedAt: 2026-12-25
+    note: For business class and airline status passengers.

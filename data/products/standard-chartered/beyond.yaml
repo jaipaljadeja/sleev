@@ -1,0 +1,37 @@
+name: Beyond
+type: credit-card
+issuer: standard-chartered
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary-and-addon
+      note: Depends on keeping your Priority Banking balance.
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://av.sc.com/in/content/docs/in-beyond-credit-card-tnc.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+      program: priority-pass
+      note: Depends on keeping your Priority Banking balance.
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://av.sc.com/in/content/docs/in-beyond-credit-card-tnc.pdf
+    verifiedAt: 2026-12-25

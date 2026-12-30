@@ -1,0 +1,40 @@
+name: Diners Club Black Metal
+type: credit-card
+issuer: hdfc-bank
+aliases:
+  - Diners Club Black Metal Edition
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: diners-club
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: hdfc-bank/hdfc-diners
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank
+    url: https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card

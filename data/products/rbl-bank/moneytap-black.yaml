@@ -1,0 +1,21 @@
+name: Black
+type: credit-card
+issuer: rbl-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      coverage:
+        set: rbl-bank/credit-cards
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/moneytap-black-credit-card
+    verifiedAt: 2026-12-25

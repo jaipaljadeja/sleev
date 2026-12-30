@@ -1,0 +1,22 @@
+name: Spark
+type: credit-card
+issuer: dbs-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      coverage:
+        set: dbs-bank/credit-cards
+        except:
+          - air/blr/080-lounge-t2-dom
+          - air/blr/080-international-lounge-t2-intl
+          - air/bom/loyalty-lounge-t2-intl
+      note: 1 visit a quarter on Spark 5 and Spark 10, 2 on Spark 20. The bank’s terms only run to 31 August 2025, so ask if this still applies.
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25

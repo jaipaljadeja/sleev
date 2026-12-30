@@ -1,0 +1,16 @@
+name: EazyDiner
+type: credit-card
+issuer: indusind-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: none
+      where: domestic
+      note: This ended on 15 July 2025.
+    sources:
+      - label: IndusInd Bank notice
+        url: https://www.indusind.bank.in/content/dam/indusind-corporate/Other/Changes-to-Your-EazyDiner-Signature-CreditCard.pdf
+    verifiedAt: 2026-12-25

@@ -1,0 +1,34 @@
+name: Celesta
+type: credit-card
+issuer: indusind-bank
+networks:
+  - network: american-express
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        spend:
+          amount: "150000"
+          currency: INR
+          window: previous-quarter
+    sources:
+      - label: IndusInd Bank lounge terms
+        url: https://www.indusind.bank.in/content/dam/indusind-corporate/Other/Lounge-Terms-and-Conditions.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: quarter
+      program: priority-pass
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/microsites/celesta/celesta-travel.html
+    verifiedAt: 2026-12-25

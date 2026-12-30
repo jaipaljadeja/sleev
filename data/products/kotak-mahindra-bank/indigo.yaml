@@ -1,0 +1,9 @@
+name: IndiGo
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: light
+sources:
+  - label: Kotak credit card questions
+    url: https://www.kotak.bank.in/en/get-help/credit-card.html

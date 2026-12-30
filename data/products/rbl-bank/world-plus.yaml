@@ -1,0 +1,24 @@
+name: World Plus
+type: credit-card
+issuer: rbl-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "35000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: rbl-bank/credit-cards
+      note: Up to 8 visits a year.
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-plus-credit-card
+    verifiedAt: 2026-12-25

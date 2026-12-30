@@ -1,0 +1,56 @@
+name: Infinia Metal
+type: credit-card
+issuer: hdfc-bank
+aliases:
+  - Infinia Metal Edition
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+    variant: mastercard/world
+  - network: visa
+    variant: visa/infinite
+fees:
+  joining:
+    amount: "12500"
+    currency: INR
+  annual:
+    amount: "12500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹10 lakh in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/infinia-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: hdfc-bank/hdfc-infinia
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/infinia-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/infinia-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank
+    url: https://www.hdfc.bank.in/credit-cards/infinia-credit-card

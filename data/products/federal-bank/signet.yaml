@@ -1,0 +1,28 @@
+name: Signet
+type: credit-card
+issuer: federal-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+    sources:
+      - label: Federal Bank card page
+        url: https://www.federal.bank.in/visa-signet-credit-card
+      - label: Federal Bank lounge terms
+        url: https://www.federal.bank.in/airport-lounge-access-for-credit-cards-terms-and-conditions
+    verifiedAt: 2026-12-25
+sources:
+  - label: Federal Bank
+    url: https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program
+verifiedAt: 2026-12-25

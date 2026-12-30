@@ -1,0 +1,32 @@
+name: Insignia Preferred Banking
+type: credit-card
+issuer: rbl-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      coverage:
+        set: rbl-bank/credit-cards
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/insignia-preferred-banking-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      program: priority-pass
+      note: Guests share the 6 visits. Spend ₹1 lakh in a month for one more.
+    sources:
+      - label: RBL Bank lounge access
+        url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/insignia-preferred-banking-credit-card
+    verifiedAt: 2026-12-25

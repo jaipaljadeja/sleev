@@ -1,0 +1,6 @@
+name: Urbane Gold
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: dark

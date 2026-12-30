@@ -1,0 +1,56 @@
+name: Atlas
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+    variant: visa/signature
+fees:
+  joining:
+    amount: "5000"
+    currency: INR
+  annual:
+    amount: "5000"
+    currency: INR
+  note: Plus GST.
+  sources:
+    - label: Axis Bank fees
+      url: https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 8
+        period: year
+      coverage:
+        set: axis-bank/set-b
+      note: On Silver. Gold gets 12 and Platinum gets 18.
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+      - label: Axis Bank card page
+        url: https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      program: priority-pass
+      note: On Silver. Gold gets 6 and Platinum gets 12.
+    sources:
+      - label: Axis Bank card page
+        url: https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: Axis Bank
+    url: https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card

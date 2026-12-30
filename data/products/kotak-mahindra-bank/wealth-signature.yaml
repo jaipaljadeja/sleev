@@ -1,0 +1,14 @@
+name: Wealth Management Signature
+type: credit-card
+issuer: kotak-mahindra-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: Kotak lounge terms
+        url: https://images.kotak.bank.in/bank/mailers/2023/files/Lounge%20MITC%2012-5%20Revised.pdf
+    verifiedAt: 2026-12-25

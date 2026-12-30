@@ -1,0 +1,21 @@
+name: Millennia lounges
+lounges:
+  - air/blr/080-lounge-east-t1-dom
+  - air/bom/adani-lounge-t2-dom
+  - air/bom/adani-silver-lounge-t2-intl
+  - air/ccu/travel-club-annex-dom
+  - air/ccu/travel-club-dom
+  - air/del/encalm-lounge-t2-dom
+  - air/del/encalm-lounge-t3-dom
+  - air/del/encalm-lounge-t3-intl
+  - air/hyd/encalm-lounge-t1-dom
+  - air/hyd/encalm-lounge-t1-intl
+  - air/maa/travel-club-a-t1-dom
+  - air/maa/travel-club-b-t1-dom
+  - air/maa/travel-club-t2-intl
+  - air/maa/travel-club-t4-dom
+  - air/nmi/adani-lounge-t1-dom
+verifiedAt: 2026-12-25
+sources:
+  - label: Hoi lounge list
+    url: https://lms.hoi.in/lounge-list/MIL

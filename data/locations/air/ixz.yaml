@@ -1,0 +1,18 @@
+code: IXZ
+name: Veer Savarkar International Airport
+city: Sri Vijaya Puram
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/ixz/uttham-lounge-t1-dom
+    name: Uttham Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25

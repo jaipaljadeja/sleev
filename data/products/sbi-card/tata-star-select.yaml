@@ -1,0 +1,20 @@
+name: Tata Star Select
+type: credit-card
+issuer: sbi-card
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      coverage:
+        set: sbi-card/set-b
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+      - label: Tata Card page
+        url: https://www.tatacard.com/tata-en/personal/credit-cards/premium-cards/tata-star-platinum-card.page
+    verifiedAt: 2026-12-25

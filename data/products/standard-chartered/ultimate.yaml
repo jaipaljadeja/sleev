@@ -1,0 +1,58 @@
+name: Ultimate
+type: credit-card
+issuer: standard-chartered
+networks:
+  - network: mastercard
+    variant: mastercard/world-elite
+  - network: visa
+    variant: visa/infinite
+fees:
+  joining:
+    amount: "5000"
+    currency: INR
+  annual:
+    amount: "5000"
+    currency: INR
+  note: Plus GST.
+  sources:
+    - label: Standard Chartered fees
+      url: https://www.sc.bank.in/credit-cards/ultimate-card/
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://www.sc.bank.in/credit-cards/ultimate-card/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: month
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://www.sc.bank.in/credit-cards/ultimate-card/
+    verifiedAt: 2026-12-25
+sources:
+  - label: Standard Chartered
+    url: https://www.sc.bank.in/credit-cards/ultimate-card/
+verifiedAt: 2026-12-25

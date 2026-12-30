@@ -1,0 +1,22 @@
+name: Something is wrong or changed
+description: A fee, a lounge rule, a name, or a card that is no longer offered.
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Never post card numbers, statements or screenshots of your account.
+  - type: input
+    id: card
+    attributes:
+      label: Bank and card
+      placeholder: Axis Bank Atlas
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Link to the bank's page
+      placeholder: https://

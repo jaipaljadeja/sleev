@@ -1,0 +1,38 @@
+name: Pinnacle
+type: credit-card
+issuer: indusind-bank
+networks:
+  - network: mastercard
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "150000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: indusind-bank/pinnacle
+    sources:
+      - label: IndusInd Bank lounge terms
+        url: https://www.indusind.bank.in/content/dam/indusind-corporate/Other/Lounge-Terms-and-Conditions.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: quarter
+      program: priority-pass
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html
+    verifiedAt: 2026-12-25

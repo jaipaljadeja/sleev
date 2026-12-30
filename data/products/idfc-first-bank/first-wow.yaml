@@ -1,0 +1,8 @@
+name: FIRST WOW!
+type: credit-card
+issuer: idfc-first-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa

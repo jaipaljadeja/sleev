@@ -1,0 +1,29 @@
+name: Taj
+type: credit-card
+issuer: hsbc
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/taj/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      conditions:
+        holder: primary
+      program: priority-pass
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/taj/taj-airport-lounge-tnc.pdf
+    verifiedAt: 2026-12-25

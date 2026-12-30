@@ -1,0 +1,34 @@
+name: Flipkart
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+  - network: visa
+fees:
+  joining:
+    amount: "500"
+    currency: INR
+  annual:
+    amount: "500"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹3.5 lakh in a year.
+  sources:
+    - label: Axis Bank fees
+      url: https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card
+  verifiedAt: 2026-12-25
+sources:
+  - label: Axis Bank
+    url: https://www.axisbank.com/docs/default-source/press-releases/flipkart-axis-bank-launch-co-branded-credit-card-powered-by-mastercard.pdf
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: none
+      where: domestic
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25

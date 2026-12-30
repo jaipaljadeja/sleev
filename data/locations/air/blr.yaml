@@ -1,0 +1,167 @@
+code: BLR
+name: Kempegowda International Airport
+city: Bengaluru
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/blr/080-arrivals-t1-dom
+    name: 080 Lounge (Arrivals)
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-arrivals-t2-intl
+    name: 080 Lounge (Arrivals)
+    terminal: T2
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - american-express
+        - mastercard
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-international-lounge-t2-intl
+    name: 080 International Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-lounge-east-t1-dom
+    name: 080 Lounge East
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-lounge-t2-dom
+    name: 080 Lounge
+    terminal: T2
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-lounge-west-1-t1-dom
+    name: 080 Lounge West 1
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-lounge-west-2-t1-dom
+    name: 080 Lounge West 2
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-vip-arrivals-t2-intl
+    name: 080 VIP Lounge (Arrivals)
+    terminal: T2
+    area: international
+    status: open
+    operator: tfs
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-vip-lounge-t1-dom
+    name: 080 VIP Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-vip-lounge-t2-dom
+    name: 080 VIP Lounge
+    terminal: T2
+    area: domestic
+    status: open
+    operator: adl
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/080-vip-lounge-t2-intl
+    name: 080 VIP Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: tfs
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - id: air/blr/encalm-lounge-t2-dom
+    name: Encalm Lounge (T2)
+    terminal: T2
+    area: domestic
+  - id: air/blr/gate-z-lounge-t2-intl
+    name: Gate Z Lounge
+    terminal: T2
+    area: international
+    status: open
+    sources:
+      - label: Plaza Premium Lounge
+        url: https://www.plazapremiumlounge.com/en-uk/find/india-middle-east-south-africa/india/bangalore
+    verifiedAt: 2026-12-25

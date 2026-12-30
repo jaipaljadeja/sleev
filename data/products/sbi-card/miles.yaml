@@ -1,0 +1,26 @@
+name: Miles
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 4
+        period: year
+      note: At most 2 a quarter. Every ₹1 lakh you spend adds 1 visit, up to 8 a year.
+      coverage:
+        set: sbi-card/set-a
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles.html
+    verifiedAt: 2026-12-25

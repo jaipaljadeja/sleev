@@ -1,0 +1,24 @@
+name: Xcite Ultra
+type: credit-card
+issuer: au-small-finance-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: au-small-finance-bank/au-credit-card
+    sources:
+      - label: AU Small Finance Bank lounge access
+        url: https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf
+    verifiedAt: 2026-12-25

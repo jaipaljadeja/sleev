@@ -1,0 +1,22 @@
+name: NRI Royale Signature
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary
+      note: The bank’s own pages disagree on this, so ask before you travel.
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/nri-royale-signature-card.html
+    verifiedAt: 2026-12-25

@@ -1,0 +1,51 @@
+name: Zenith+
+type: credit-card
+issuer: au-small-finance-bank
+networks:
+  - network: visa
+    variant: visa/signature
+fees:
+  joining:
+    amount: "4999"
+    currency: INR
+  annual:
+    amount: "4999"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹8 lakh in a year.
+  sources:
+    - label: AU Small Finance Bank fees
+      url: https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: au-small-finance-bank/au-premium-credit-card
+      note: The bank doesn’t say how many visits are free.
+    sources:
+      - label: AU Small Finance Bank lounge terms
+        url: https://www.au.bank.in/pdf/zenith-plus-credit-card/au-small-finance-bank-cc-airport-lounge-terms-conditions.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: AU Small Finance Bank lounge access
+        url: https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf
+    verifiedAt: 2026-12-25
+sources:
+  - label: AU Small Finance Bank
+    url: https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card

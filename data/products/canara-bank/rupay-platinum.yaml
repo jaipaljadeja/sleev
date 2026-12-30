@@ -1,0 +1,19 @@
+name: RuPay Platinum
+type: credit-card
+issuer: canara-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      note: Up to 4 visits a year.
+    sources:
+      - label: Canara Bank lounge access
+        url: https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features
+    verifiedAt: 2026-12-25

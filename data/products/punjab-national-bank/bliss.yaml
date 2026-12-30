@@ -1,0 +1,34 @@
+name: Bliss
+type: credit-card
+issuer: punjab-national-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        holder: primary
+    sources:
+      - label: Punjab National Bank lounge access
+        url: https://creditcard.pnb.bank.in/types13.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 1
+        period: year
+      conditions:
+        holder: primary
+    sources:
+      - label: Punjab National Bank lounge access
+        url: https://creditcard.pnb.bank.in/types13.html
+    verifiedAt: 2026-12-25

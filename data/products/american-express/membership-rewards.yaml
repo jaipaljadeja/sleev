@@ -1,0 +1,9 @@
+name: Membership Rewards
+type: credit-card
+issuer: american-express
+networks:
+  - network: american-express
+sources:
+  - label: American Express
+    url: https://www.americanexpress.com/in/credit-cards/all-cards/
+verifiedAt: 2026-12-25

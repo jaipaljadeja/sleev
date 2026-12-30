@@ -1,0 +1,5 @@
+name: SmartEarn
+type: credit-card
+issuer: american-express
+networks:
+  - network: american-express

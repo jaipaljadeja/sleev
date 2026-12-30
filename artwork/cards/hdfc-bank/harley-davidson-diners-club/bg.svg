@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+<defs>
+<radialGradient id="a" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(730 60)scale(1150 1900)"><stop offset="0" stop-color="#393939"/><stop offset="0.15" stop-color="#373737"/><stop offset="0.35" stop-color="#313131"/><stop offset="0.5" stop-color="#2a2a2a"/><stop offset="0.62" stop-color="#242424"/><stop offset="0.72" stop-color="#1f1f1f"/><stop offset="0.85" stop-color="#161616"/><stop offset="1" stop-color="#0f0f0f"/></radialGradient>
+<path id="h" d="M792.7 231.8 L792.7 252.3 C714.8 300.6 639.5 324.8 540.1 334.5 L540.1 360.8 C557.8 375.9 570.7 394.7 576.6 418.9 L563.2 418.9 C556.7 394.7 545.4 380.2 525 367.3 L525 320.5 C628.8 311.4 709.4 284.5 792.7 231.8Z M558.9 657.5 L572.9 657.5 C570.7 674.2 561.6 687.6 545.4 699.5 C618 762.9 720.1 832.8 792.7 838.1 L792.7 855.3 C709.4 849.9 618 784.4 525 699.5 C542.8 688.7 554.6 675.8 558.9 657.5Z"/>
+</defs>
+<path fill="url(#a)" d="M0 0h1586v1000H0z"/>
+<g fill="#f98d3c"><use href="#h"/><use href="#h" transform="translate(1585.4 0)scale(-1 1)"/><path fill-rule="evenodd" d="M377.5 441.5h828v192h-828zM395.5 458v160h793V458z"/></g>
+</svg>

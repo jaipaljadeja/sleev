@@ -1,0 +1,83 @@
+name: Release
+
+# Started by hand, so several merged changes can go out together.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: release
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-latest # For aa, which makes the .aar.
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      revision: ${{ steps.revision.outputs.revision }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm test
+
+      - name: Choose the revision
+        id: revision
+        run: |
+          day=$(date -u +%d-%m-%Y)
+          last=$(gh release list --limit 100 --json tagName --jq "[.[].tagName | select(startswith(\"$day.\")) | split(\".\")[1] | tonumber] | max // 0")
+          echo "revision=$day.$((last + 1))" >> "$GITHUB_OUTPUT"
+
+      - name: Compare with the last release
+        run: |
+          set -o pipefail
+          mkdir -p dist
+          latest=$(gh release list --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName // ""')
+          if [ -z "$latest" ]; then
+            echo "First release." > dist/notes.md
+          else
+            gh release download "$latest" --pattern catalogue.json --dir last
+            pnpm -s run compare last/catalogue.json | tee dist/notes.md
+          fi
+          cat dist/notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      - run: pnpm run build --revision "$REVISION"
+        env:
+          REVISION: ${{ steps.revision.outputs.revision }}
+      - run: aa archive -d v1 -o catalogue-v1.aar
+        working-directory: dist
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release
+          path: |
+            dist/notes.md
+            dist/catalogue-v1.aar
+            dist/v1/catalogue.json
+
+  # On its own, so only this step can write to the repository.
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: release
+      - run: gh release create "$REVISION" catalogue-v1.aar v1/catalogue.json --title "$REVISION" --notes-file notes.md --target "$GITHUB_SHA" --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REVISION: ${{ needs.build.outputs.revision }}

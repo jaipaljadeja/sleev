@@ -1,0 +1,18 @@
+code: JDH
+name: Jodhpur Airport
+city: Jodhpur
+country: IN
+lounges:
+  - id: air/jdh/executive-lounge-dom
+    name: Executive Lounge
+    area: domestic
+    status: open
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

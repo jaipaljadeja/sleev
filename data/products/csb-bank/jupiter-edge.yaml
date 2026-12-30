@@ -1,0 +1,46 @@
+name: Jupiter Edge
+type: credit-card
+issuer: csb-bank
+aliases:
+  - Edge CSB Bank RuPay
+designs:
+  - id: bg
+    text: dark
+networks:
+  - network: rupay
+sources:
+  - label: Jupiter Edge CSB Bank terms
+    url: https://jupiter.money/edge-upi-terms-and-conditions/
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "30000"
+          currency: INR
+          window: previous-3-months
+      note: Jupiter sends a voucher for each visit. The same terms also say 2 a quarter, so check in the Jupiter app.
+    sources:
+      - label: Jupiter Edge CSB Bank terms
+        url: https://jupiter.money/edge-upi-terms-and-conditions/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+      program: priority-pass
+      note: Ask for a Priority Pass first.
+    sources:
+      - label: Jupiter Edge CSB Bank terms
+        url: https://jupiter.money/edge-upi-terms-and-conditions/
+    verifiedAt: 2026-12-25

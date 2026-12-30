@@ -1,0 +1,32 @@
+name: Premier
+type: credit-card
+issuer: hsbc
+networks:
+  - network: mastercard
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/premier/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 8
+        period: year
+      conditions:
+        holder: primary-and-addon
+      program: loungekey
+    sources:
+      - label: HSBC lounge access
+        url: https://www.hsbc.bank.in/credit-cards/products/premier/
+    verifiedAt: 2026-12-25

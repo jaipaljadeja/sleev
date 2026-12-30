@@ -1,0 +1,19 @@
+name: Prime Pro
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      note: The bank doesn’t say how many visits are free.
+      coverage:
+        set: sbi-card/set-b
+    sources:
+      - label: SBI Card lounge access
+        url: https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page
+    verifiedAt: 2026-12-25

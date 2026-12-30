@@ -1,0 +1,17 @@
+name: A card is missing
+description: Ask for a card, a bank, an airport or a lounge.
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Never post card numbers, statements or screenshots of your account.
+  - type: input
+    id: name
+    attributes:
+      label: Bank and card, or airport and lounge
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official page
+      placeholder: https://
+    validations: { required: true }

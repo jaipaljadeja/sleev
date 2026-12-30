@@ -1,0 +1,53 @@
+code: GAU
+name: Lokpriya Gopinath Bordoloi International Airport
+city: Guwahati
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/gau/adani-silver-lounge-t2-dom
+    name: Adani Silver Lounge
+    terminal: T2
+    area: domestic
+    hours: 24 hours
+    status: open
+    accepts:
+      programs:
+        - priority-pass
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/lokpriya-gopinath-bordoloi-international/gau4-adani-silver-lounge-gau-t2
+    verifiedAt: 2026-12-25
+  - id: air/gau/the-lounge-first-floor-t1-dom
+    name: The Lounge (First Floor)
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/gau/the-lounge-ground-floor-t1-dom
+    name: The Lounge (Ground Floor)
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

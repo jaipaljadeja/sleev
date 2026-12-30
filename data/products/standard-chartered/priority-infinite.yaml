@@ -1,0 +1,36 @@
+name: Priority Visa Infinite
+type: credit-card
+issuer: standard-chartered
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: month
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+      note: Needs ₹30 lakh with the bank in the month you travel.
+    sources:
+      - label: Standard Chartered lounge access
+        url: https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/
+    verifiedAt: 2026-12-25

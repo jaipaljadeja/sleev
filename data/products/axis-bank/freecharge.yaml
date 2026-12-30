@@ -1,0 +1,6 @@
+name: Freecharge
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light

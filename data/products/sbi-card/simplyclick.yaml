@@ -1,0 +1,12 @@
+name: SimplyCLICK
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: visa
+sources:
+  - label: SBI Card
+    url: https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page
+verifiedAt: 2026-12-25

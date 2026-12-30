@@ -1,0 +1,17 @@
+name: IndianOil XTRA
+type: credit-card
+issuer: rbl-bank
+networks:
+  - network: mastercard
+fees:
+  joining:
+    amount: "1500"
+    currency: INR
+  annual:
+    amount: "1500"
+    currency: INR
+  note: Plus GST. No annual fee if you spend over ₹2.75 lakh in a year.
+  sources:
+    - label: RBL Bank fees
+      url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/indianoil-rbl-bank-xtra-credit-card
+  verifiedAt: 2026-12-25

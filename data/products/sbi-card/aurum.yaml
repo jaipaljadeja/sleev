@@ -1,0 +1,35 @@
+name: Aurum
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 4
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: SBI Card AURUM benefits
+        url: https://www.aurumcreditcard.com/benefits.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      program: dreamfolks
+      guests:
+        visits: 1
+        period: quarter
+    sources:
+      - label: SBI Card AURUM benefits
+        url: https://www.aurumcreditcard.com/benefits.html
+    verifiedAt: 2026-12-25

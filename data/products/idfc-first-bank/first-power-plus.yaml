@@ -1,0 +1,21 @@
+name: FIRST Power+
+type: credit-card
+issuer: idfc-first-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-month
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25

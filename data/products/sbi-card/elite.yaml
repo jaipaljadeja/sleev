@@ -1,0 +1,53 @@
+name: Elite
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+  - network: visa
+fees:
+  joining:
+    amount: "4999"
+    currency: INR
+  annual:
+    amount: "4999"
+    currency: INR
+  note: Plus GST. No annual fee if you spend ₹10 lakh or more in a year.
+  sources:
+    - label: SBI Card fees
+      url: https://www.sbicard.com/sbi-card-en/assets/docs/pdf/kfs/key-fact-statement.pdf
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      conditions:
+        holder: primary
+      program: priority-pass
+      note: At most 2 a quarter. Lounges outside India only.
+    verifiedAt: 2026-12-25
+    sources:
+      - label: SBI Card page
+        url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html
+sources:
+  - label: SBI Card
+    url: https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html

@@ -1,0 +1,17 @@
+code: RDP
+name: Kazi Nazrul Islam Airport
+city: Durgapur
+country: IN
+lounges:
+  - id: air/rdp/flurys-dom
+    name: Flurys
+    area: domestic
+    status: open
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25

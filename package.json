@@ -1,0 +1,29 @@
+{
+  "name": "sleev",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node src/cli/check.ts",
+    "build": "node src/cli/build.ts",
+    "preview": "node src/cli/preview.ts",
+    "compare": "node src/cli/compare.ts",
+    "schema": "node src/cli/schema.ts && prettier --write --log-level warn schema",
+    "format": "prettier --write --log-level warn .",
+    "test": "tsc && prettier --check --log-level warn . && node --test && pnpm run check"
+  },
+  "dependencies": {
+    "htmlparser2": "^12.0.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2"
+  }
+}

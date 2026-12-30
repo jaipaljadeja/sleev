@@ -1,0 +1,28 @@
+name: First Preferred
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "75000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: yes-bank/credit-cards
+      note: The bank’s December 2026 terms no longer name this card, so ask the bank.
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+      program: priority-pass

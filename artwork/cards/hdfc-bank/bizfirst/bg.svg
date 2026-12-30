@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+      <stop offset="0.144" stop-color="#2290bf" />
+      <stop offset="0.287" stop-color="#3297c5" />
+      <stop offset="0.479" stop-color="#58a7d1" />
+      <stop offset="0.671" stop-color="#80bae0" />
+      <stop offset="0.814" stop-color="#8dc9eb" />
+      <stop offset="0.994" stop-color="#9ad9f7" />
+    </linearGradient>
+    <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="127" y1="256" x2="289" y2="32">
+      <stop offset="0" stop-color="#006da2" />
+      <stop offset="1" stop-color="#5294c1" />
+    </linearGradient>
+    <linearGradient id="arrow" gradientUnits="userSpaceOnUse" x1="513" y1="748" x2="818" y2="328">
+      <stop offset="0" stop-color="#006da2" />
+      <stop offset="0.532" stop-color="#5294c1" />
+      <stop offset="1" stop-color="#3bb2e4" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1586v1000H0z" />
+  <path fill="url(#top)" d="M25 0H431L493 62L291 264z" />
+  <path fill="#006da2" d="M0 479L216 694L0 909z" />
+  <path fill="url(#arrow)" d="M607 178L1128 695L821 1000H416L723 694L407 377z" />
+</svg>

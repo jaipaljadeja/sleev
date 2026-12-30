@@ -1,0 +1,30 @@
+name: Select
+type: credit-card
+issuer: punjab-national-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Punjab National Bank lounge access
+        url: https://creditcard.pnb.bank.in/types6.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+    sources:
+      - label: Punjab National Bank lounge access
+        url: https://creditcard.pnb.bank.in/types6.html
+    verifiedAt: 2026-12-25

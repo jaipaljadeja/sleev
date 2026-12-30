@@ -1,0 +1,12 @@
+code: IXU
+name: Chhatrapati Sambhaji Maharaj Airport
+city: Aurangabad
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/ixu/private-lounge
+    name: Private Lounge
+    terminal: T1
+    area: domestic

@@ -1,0 +1,45 @@
+name: Millennia
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+  - network: visa
+fees:
+  joining:
+    amount: "1000"
+    currency: INR
+  annual:
+    amount: "1000"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹1 lakh in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/millennia-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "100000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: hdfc-bank/millennia
+      note: You choose either this visit or a ₹1,000 gift voucher.
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/millennia-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank
+    url: https://www.hdfc.bank.in/millennia-cards

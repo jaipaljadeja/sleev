@@ -1,0 +1,36 @@
+name: Mastercard World
+type: credit-card
+issuer: canara-bank
+networks:
+  - network: mastercard
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 3
+        period: quarter
+      guests:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Canara Bank lounge access
+        url: https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+      guests:
+        visits: 2
+        period: year
+    sources:
+      - label: Canara Bank lounge access
+        url: https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features
+    verifiedAt: 2026-12-25

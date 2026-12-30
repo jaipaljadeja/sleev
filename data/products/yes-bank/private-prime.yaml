@@ -1,0 +1,42 @@
+name: Private Prime
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: yes-bank/private
+      note: The 4 guest visits are shared between domestic and international.
+    sources:
+      - label: YES Bank domestic lounge rules
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT23CDBE6F27E4444AA0A336DDB2885343/native/ybl_yes_bank_domestic_lounge_access.pdf
+      - label: YES Bank credit card terms, December 2026
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary-and-addon
+      note: The 4 guest visits are shared between domestic and international. Priority Pass on Visa and Mastercard, LoungeKey on RuPay. Turn on international online payments first.
+    sources:
+      - label: YES Bank international lounge rules
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTC90AD7CBA89846138A890279239DBE36/native/yes_bank_international_lounge_program.pdf
+      - label: YES Bank credit card terms, December 2026
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf
+    verifiedAt: 2026-12-25

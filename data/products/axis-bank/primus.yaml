@@ -1,0 +1,39 @@
+name: Primus
+type: credit-card
+issuer: axis-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      coverage:
+        set: axis-bank/set-b
+        except:
+          - air/blr/080-lounge-east-t1-dom
+        lounges:
+          - air/blr/080-lounge-west-1-t1-dom
+          - air/blr/080-lounge-west-2-t1-dom
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 12
+        period: year
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: Axis Bank lounge access
+        url: https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-axis-bank-primus-credit-card.pdf
+    verifiedAt: 2026-12-25

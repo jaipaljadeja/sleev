@@ -1,0 +1,31 @@
+name: RuPay Select
+type: credit-card
+issuer: bank-of-india
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Bank of India card page
+        url: https://bankofindia.bank.in/credit-card/rupay-select
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+      program: rupay-lounge-program
+    sources:
+      - label: Bank of India card page
+        url: https://bankofindia.bank.in/credit-card/rupay-select
+    verifiedAt: 2026-12-25

@@ -1,0 +1,26 @@
+name: Shoprite
+type: credit-card
+issuer: rbl-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+  - network: rupay
+  - network: visa
+fees:
+  joining:
+    amount: "500"
+    currency: INR
+  annual:
+    amount: "500"
+    currency: INR
+  note: Plus GST. No annual fee if you spend ₹1.5 lakh or more in a year.
+  sources:
+    - label: RBL Bank fees
+      url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/shoprite-credit-card
+  verifiedAt: 2026-12-25
+sources:
+  - label: RBL Bank
+    url: https://www.rbl.bank.in/personal-banking/cards/credit-cards/network-guide
+verifiedAt: 2026-12-25

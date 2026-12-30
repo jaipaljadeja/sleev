@@ -1,0 +1,7 @@
+name: Smart
+type: credit-card
+issuer: standard-chartered
+sources:
+  - label: Standard Chartered
+    url: https://www.sc.bank.in/credit-cards/smart-credit-card/
+verifiedAt: 2026-12-25

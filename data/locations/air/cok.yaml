@@ -1,0 +1,53 @@
+code: COK
+name: Cochin International Airport
+city: Kochi
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T3
+    name: Terminal 3
+lounges:
+  - id: air/cok/earth-business-lounge-t3-intl
+    name: Earth Business Lounge
+    terminal: T3
+    area: international
+    status: open
+    operator: encalm
+    sources:
+      - label: YES Bank lounge list
+        url: https://www.loungeone.ai/lounge-yesbank
+    verifiedAt: 2026-12-25
+  - id: air/cok/earth-lounge-t1-dom
+    name: Earth Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: tfs
+    accepts:
+      networks:
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/cok/earth-lounge-t3-intl
+    name: Earth Lounge
+    terminal: T3
+    area: international
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25

@@ -1,0 +1,91 @@
+code: AMD
+name: Sardar Vallabhbhai Patel International Airport
+city: Ahmedabad
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/amd/adani-lounge-t2-dom
+    name: Adani Lounge
+    terminal: T2
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/amd/adani-lounge-t2-intl
+    name: Adani Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - rupay
+    sources:
+      - label: RBL Bank lounge list
+        url: https://webassets.rbl.bank.in/document/credit-cards/mastercard-visa-india-lounge-program-lounge-list.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/amd/adani-loyalty-lounge-t1-dom
+    name: Adani Loyalty Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - id: air/amd/adani-silver-lounge-t2-intl
+    name: Adani Silver Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/amd/encalm
+    name: Encalm Lounge
+    terminal: T2
+    area: international
+  - id: air/amd/the-lounge-t1-dom
+    name: The Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

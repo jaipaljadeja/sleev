@@ -1,0 +1,22 @@
+name: Diners Club Premium
+type: credit-card
+issuer: hdfc-bank
+networks:
+  - network: diners-club
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 6
+        period: year
+      conditions:
+        holder: primary
+      note: Shared between domestic and international. From the bank’s 2020 terms, the latest that name this card.
+    sources:
+      - label: HDFC Bank Diners Club lounge terms
+        url: https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/intermiles-diners-club-credit-card/diner.pdf
+    verifiedAt: 2026-12-25
+status: discontinued

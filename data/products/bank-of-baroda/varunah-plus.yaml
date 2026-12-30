@@ -1,0 +1,23 @@
+name: Varunah Plus
+type: credit-card
+issuer: bank-of-baroda
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 3
+        period: quarter
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: bank-of-baroda/bob-credit-card
+    sources:
+      - label: Bank of Baroda lounge access
+        url: https://media.bobcard.co.in/media/0h5cim12/features-and-rewards-important-terms-conditions-16112026.pdf
+    verifiedAt: 2026-12-25

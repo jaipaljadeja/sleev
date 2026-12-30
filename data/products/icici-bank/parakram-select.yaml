@@ -1,0 +1,29 @@
+name: Parakram Select
+type: credit-card
+issuer: icici-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "75000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: icici-bank/credit-cards
+        except:
+          - air/blr/080-vip-lounge-t1-dom
+          - air/blr/080-vip-lounge-t2-dom
+          - air/blr/080-vip-lounge-t2-intl
+          - air/del/encalm-priv-t1-dom
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25

@@ -1,0 +1,28 @@
+name: Prime Advantage
+type: credit-card
+issuer: sbi-card
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      coverage:
+        set: sbi-card/set-b
+      note: From card comparison sites. SBI Card has no page for this card.
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      program: priority-pass
+      note: At most 2 a quarter. From card comparison sites. SBI Card has no page for this card.

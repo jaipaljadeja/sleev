@@ -1,0 +1,6 @@
+name: Neo
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light

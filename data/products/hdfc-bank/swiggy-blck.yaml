@@ -1,0 +1,25 @@
+name: Swiggy BLCK
+type: credit-card
+issuer: hdfc-bank
+aliases:
+  - Swiggy Black
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: mastercard
+fees:
+  joining:
+    amount: "1000"
+    currency: INR
+  annual:
+    amount: "1000"
+    currency: INR
+  note: Plus GST. No joining fee if you spend ₹75,000 in the first 90 days.
+  sources:
+    - label: HDFC Bank card page
+      url: https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card
+  verifiedAt: 2026-12-25
+sources:
+  - label: HDFC Bank card page
+    url: https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card

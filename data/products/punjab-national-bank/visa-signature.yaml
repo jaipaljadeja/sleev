@@ -1,0 +1,15 @@
+name: Visa Signature
+type: credit-card
+issuer: punjab-national-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: none
+      where: domestic
+    sources:
+      - label: Punjab National Bank card page
+        url: https://creditcard.pnb.bank.in/types9.html
+    verifiedAt: 2026-12-25

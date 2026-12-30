@@ -1,0 +1,36 @@
+- group: Rewards
+  id: cashback
+  label: Cashback
+- group: Dining
+  id: dining
+  label: Dining
+- group: Entertainment
+  id: entertainment
+  label: Entertainment
+- group: Forex
+  id: forex
+  label: Forex
+- group: Fuel
+  id: fuel
+  label: Fuel
+- group: Travel & Protection
+  id: golf
+  label: Golf
+- group: Travel & Protection
+  id: insurance
+  label: Insurance
+- group: Lounge
+  id: lounge
+  label: Lounge
+- group: Membership
+  id: membership
+  label: Membership
+- group: Other
+  id: other
+  label: Other
+- group: Rewards
+  id: rewards
+  label: Rewards
+- group: Travel
+  id: travel
+  label: Travel

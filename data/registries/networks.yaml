@@ -1,0 +1,12 @@
+- id: american-express
+  name: American Express
+- id: diners-club
+  name: Diners Club
+- id: jcb
+  name: JCB
+- id: mastercard
+  name: Mastercard
+- id: rupay
+  name: RuPay
+- id: visa
+  name: Visa

@@ -1,0 +1,33 @@
+name: Diners Club Miles
+type: credit-card
+issuer: hdfc-bank
+networks:
+  - network: diners-club
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 6
+        period: year
+      note: Shared between domestic and international.
+    sources:
+      - label: HDFC Bank card page
+        url: https://www.hdfc.bank.in/credit-cards/diners-club-miles-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 6
+        period: year
+      note: Shared between domestic and international.
+    sources:
+      - label: HDFC Bank card page
+        url: https://www.hdfc.bank.in/credit-cards/diners-club-miles-credit-card
+    verifiedAt: 2026-12-25
+status: discontinued

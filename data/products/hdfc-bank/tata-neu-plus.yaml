@@ -1,0 +1,41 @@
+name: Tata Neu Plus
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+fees:
+  joining:
+    amount: "499"
+    currency: INR
+  annual:
+    amount: "499"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹1 lakh in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: hdfc-bank/tata-neu-plus
+      note: Comes as a voucher you claim after spending.
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card
+    verifiedAt: 2026-12-25

@@ -1,0 +1,19 @@
+name: Jupiter Edge+
+type: credit-card
+issuer: csb-bank
+aliases:
+  - Edge Plus
+  - Edge+ CSB Bank
+designs:
+  - id: bg
+    text: dark
+    networks: [rupay]
+  - id: bg-v2
+    text: dark
+    networks: [mastercard]
+networks:
+  - network: rupay
+  - network: mastercard
+sources:
+  - label: Jupiter Edge+ terms
+    url: https://jupiter.money/edge-csb-terms-conditions/

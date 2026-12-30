@@ -1,0 +1,37 @@
+name: FIRST Private
+type: credit-card
+issuer: idfc-first-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      guests:
+        visits: 4
+        period: year
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: Railway Lounges
+    loungeAccess:
+      state: known
+      where: railway
+      allowance: unlimited
+    sources:
+      - label: IDFC FIRST Bank lounge access
+        url: https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access
+    verifiedAt: 2026-12-25

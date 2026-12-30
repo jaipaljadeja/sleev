@@ -1,0 +1,24 @@
+name: Imperio
+type: credit-card
+issuer: federal-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "40000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+    sources:
+      - label: Federal Bank card page
+        url: https://www.federal.bank.in/visa-imperio-credit-card
+      - label: Federal Bank lounge terms
+        url: https://www.federal.bank.in/airport-lounge-access-for-credit-cards-terms-and-conditions
+    verifiedAt: 2026-12-25

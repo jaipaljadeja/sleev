@@ -1,0 +1,40 @@
+name: BOBCARD lounges
+lounges:
+  - air/amd/the-lounge-t1-dom
+  - air/bho/primus-lounge-t1-dom
+  - air/blr/080-lounge-t2-dom
+  - air/blr/080-lounge-west-1-t1-dom
+  - air/bom/adani-lounge-t1-dom
+  - air/bom/adani-lounge-t2-dom
+  - air/bom/good-times-bar-t1-dom
+  - air/bom/travel-club-t1-dom
+  - air/ccu/travel-club-annex-dom
+  - air/ccu/travel-club-dom
+  - air/cjb/blackberry-lounge-t1-dom
+  - air/cok/earth-lounge-t1-dom
+  - air/del/encalm-lounge-t1-dom
+  - air/del/encalm-lounge-t2-dom
+  - air/del/encalm-lounge-t3-dom
+  - air/dib/primus-lounge-t1-dom
+  - air/gau/the-lounge-ground-floor-t1-dom
+  - air/goi/travel-club-t1-dom
+  - air/hyd/encalm-lounge-t1-dom
+  - air/ixc/primus-lounge-t1-dom
+  - air/ixj/paahun-lounge-t1-dom
+  - air/ixr/airr-lounge-t1-dom
+  - air/jai/adani-lounge-t2-dom
+  - air/lko/adani-lounge-t3-dom
+  - air/maa/travel-club-a-t1-dom
+  - air/maa/travel-club-b-t1-dom
+  - air/maa/travel-club-t4-dom
+  - air/nag/mandarin-lounge-t1-dom
+  - air/nmi/adani-lounge-t1-dom
+  - air/pat/uttham-lounge-t1-dom
+  - air/pnq/elysian-lounge-dom
+  - air/sxr/paahun-lounge-t1-dom
+  - air/trv/the-lounge-t1-dom
+  - air/vox/encalm-lounge-t1-dom
+sources:
+  - label: BOBCARD lounge list
+    url: https://media.bobcard.co.in/media/0h5cim12/features-and-rewards-important-terms-conditions-16112026.pdf
+verifiedAt: 2026-12-25

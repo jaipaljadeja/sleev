@@ -1,0 +1,30 @@
+name: Jupiter Edge
+type: credit-card
+issuer: federal-bank
+status: discontinued
+aliases:
+  - Edge Federal Bank Visa
+networks:
+  - network: visa
+sources:
+  - label: Jupiter Edge Federal Bank terms
+    url: https://jupiter.money/edge-card-terms-conditions/
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      conditions:
+        spend:
+          amount: "90000"
+          currency: INR
+          window: previous-3-months
+      note: Jupiter sends a voucher for each visit.
+    sources:
+      - label: Jupiter Edge Federal Bank terms
+        url: https://jupiter.money/edge-card-terms-conditions/
+    verifiedAt: 2026-12-25

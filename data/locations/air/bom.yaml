@@ -1,0 +1,196 @@
+code: BOM
+name: Chhatrapati Shivaji Maharaj International Airport
+city: Mumbai
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+  - code: T2
+    name: Terminal 2
+lounges:
+  - id: air/bom/adani-east-lounge-t2-intl
+    name: Adani East Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/adani-lounge-t1-dom
+    name: Adani Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/adani-lounge-t2-dom
+    name: Adani Lounge
+    terminal: T2
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25
+  - id: air/bom/adani-silver-lounge-t2-intl
+    name: Adani Silver Lounge
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/aviserv-east-arrivals-t2-intl
+    name: Aviserv East (Arrivals)
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - american-express
+        - mastercard
+        - visa
+      programs:
+        - priority-pass
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/aviserv-west-arrivals-t2-intl
+    name: Aviserv West (Arrivals)
+    terminal: T2
+    area: international
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/good-times-bar-t1-dom
+    name: Good Times Bar
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/loyalty-lounge-t2-intl
+    name: Loyalty Lounge
+    terminal: T2
+    area: international
+    status: open
+    accepts:
+      networks:
+        - american-express
+        - diners-club
+        - mastercard
+      programs:
+        - priority-pass
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25
+  - id: air/bom/meghavi-air-spa-t2-dom
+    name: Meghavi Air Spa
+    terminal: T2
+    area: domestic
+    hours: 24 hours
+    status: open
+    accepts:
+      programs: &a1
+        - priority-pass
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom24s-meghavi-air-spa-lounge
+    verifiedAt: 2026-12-25
+    note: A spa. Your visit covers a short massage.
+  - id: air/bom/meghavi-air-spa-t2-intl
+    name: Meghavi Air Spa
+    terminal: T2
+    area: international
+    hours: 24 hours
+    status: open
+    accepts:
+      programs: *a1
+    sources:
+      - label: Priority Pass
+        url: https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom25s-meghavi-air-spa-lounge-intl
+    verifiedAt: 2026-12-25
+    note: A spa. Your visit covers a short massage.
+  - id: air/bom/oberoi-lounge-t2-intl
+    name: Oberoi Lounge
+    terminal: T2
+    area: international
+    status: open
+    accepts:
+      networks:
+        - mastercard
+    sources:
+      - label: RBL Bank lounge list
+        url: https://webassets.rbl.bank.in/document/credit-cards/mastercard-visa-india-lounge-program-lounge-list.pdf
+    verifiedAt: 2026-12-25
+  - id: air/bom/pranaam-lounge-t2-dom
+    name: Pranaam GVK Lounge
+    terminal: T2
+    area: domestic
+  - id: air/bom/travel-club-t1-dom
+    name: Travel Club
+    terminal: T1
+    area: domestic
+    status: temporarily-closed
+    operator: adl
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25

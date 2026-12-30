@@ -1,0 +1,41 @@
+name: PhonePe Ultimo
+type: credit-card
+issuer: hdfc-bank
+designs:
+  - id: bg
+    text: light
+networks:
+  - network: rupay
+fees:
+  joining:
+    amount: "999"
+    currency: INR
+  annual:
+    amount: "999"
+    currency: INR
+  note: Plus GST. No renewal fee if you spend ₹2 lakh in a year.
+  sources:
+    - label: HDFC Bank fees
+      url: https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card
+  verifiedAt: 2026-12-25
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "75000"
+          currency: INR
+          window: previous-quarter
+      coverage:
+        set: hdfc-bank/phonepe-ultimo
+      note: The bank’s own pages disagree on this, so ask before you travel.
+    sources:
+      - label: HDFC Bank lounge access
+        url: https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/phonepe-hdfc-bank-ultimo-credit-card/phonepe-ultimo-cc-lounge-access-t-and-cs.pdf
+    verifiedAt: 2026-12-25

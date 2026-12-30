@@ -1,0 +1,31 @@
+name: Vantage
+type: credit-card
+issuer: dbs-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      coverage:
+        set: dbs-bank/credit-cards
+      note: The bank’s terms only run to 31 August 2025, so ask if this still applies.
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      program: loungekey
+      note: The bank’s terms only run to 14 April 2025, so ask if this still applies.
+    sources:
+      - label: DBS Bank lounge access
+        url: https://www.dbs.bank.in/in/credit-cards/spark/airport-lounge-access-tnc.html
+    verifiedAt: 2026-12-25

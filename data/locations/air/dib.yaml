@@ -1,0 +1,39 @@
+code: DIB
+name: Dr. Bhupen Hazarika Airport
+city: Dibrugarh
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/dib/primus-lounge-t1-dom
+    name: Primus Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: encalm
+    accepts:
+      networks:
+        - mastercard
+        - rupay
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/dib/saptagiri-restaurant-t1-dom
+    name: Saptagiri Restaurant
+    terminal: T1
+    area: domestic
+    status: open
+    accepts:
+      networks:
+        - diners-club
+        - mastercard
+        - rupay
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+      - label: RuPay lounge list
+        url: https://www.rupay.co.in/lounges
+    verifiedAt: 2026-12-25

@@ -1,0 +1,20 @@
+name: Iconia Amex
+type: credit-card
+issuer: indusind-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+      coverage:
+        set: indusind-bank/amex
+    sources:
+      - label: IndusInd Bank lounge access
+        url: https://www.indusind.bank.in/in/en/personal/american-express-lounge-access-terms-and-conditions.html
+    verifiedAt: 2026-12-25

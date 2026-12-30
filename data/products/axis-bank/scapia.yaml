@@ -1,0 +1,22 @@
+name: Scapia
+type: credit-card
+issuer: axis-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        spend:
+          amount: "20000"
+          currency: INR
+          window: month
+    sources:
+      - label: Axis Bank card page
+        url: https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card
+    verifiedAt: 2026-12-25

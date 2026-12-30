@@ -1,0 +1,24 @@
+name: First Corporate
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 3
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+      coverage:
+        set: yes-bank/credit-cards
+    sources:
+      - label: YES Bank domestic lounge rules
+        url: https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT23CDBE6F27E4444AA0A336DDB2885343/native/ybl_yes_bank_domestic_lounge_access.pdf
+    verifiedAt: 2026-12-25

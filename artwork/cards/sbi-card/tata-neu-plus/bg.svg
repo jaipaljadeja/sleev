@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 1000">
+<defs>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="364" y1="304" x2="1053" y2="877">
+      <stop offset="0" stop-color="#00abec" />
+      <stop offset="0.171" stop-color="#009edf" />
+      <stop offset="0.257" stop-color="#0390d2" />
+      <stop offset="0.343" stop-color="#0d83c8" />
+      <stop offset="0.408" stop-color="#1f7cc1" />
+      <stop offset="0.485" stop-color="#2f74bb" />
+      <stop offset="0.57" stop-color="#456ab3" />
+      <stop offset="0.656" stop-color="#535dab" />
+      <stop offset="0.742" stop-color="#5d50a2" />
+      <stop offset="0.828" stop-color="#63449b" />
+      <stop offset="0.914" stop-color="#693393" />
+      <stop offset="1" stop-color="#692d91" />
+    </linearGradient>
+    <linearGradient id="side" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="-40" y2="1000">
+      <stop offset="0.02" stop-color="#732b90" />
+      <stop offset="0.12" stop-color="#722d91" />
+      <stop offset="0.2" stop-color="#733996" />
+      <stop offset="0.3" stop-color="#655aa8" />
+      <stop offset="0.36" stop-color="#5c60ad" />
+      <stop offset="0.41" stop-color="#4c6ab3" />
+      <stop offset="0.46" stop-color="#3a74ba" />
+      <stop offset="0.51" stop-color="#1e79bf" />
+      <stop offset="0.56" stop-color="#0a7cc0" />
+      <stop offset="0.61" stop-color="#0181c5" />
+      <stop offset="0.71" stop-color="#008ace" />
+      <stop offset="0.81" stop-color="#009ede" />
+      <stop offset="0.9" stop-color="#00aaeb" />
+      <stop offset="0.97" stop-color="#00aeef" />
+    </linearGradient>
+    <linearGradient id="corner" gradientUnits="userSpaceOnUse" x1="880" y1="0" x2="1500" y2="60">
+      <stop offset="0" stop-color="#00a8e8" />
+      <stop offset="0.2" stop-color="#00a5e6" />
+      <stop offset="0.36" stop-color="#0093d5" />
+      <stop offset="0.52" stop-color="#007cc3" />
+      <stop offset="0.66" stop-color="#0a6bb5" />
+      <stop offset="0.8" stop-color="#1462af" />
+      <stop offset="1" stop-color="#0f67b2" />
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="1120" y1="0" x2="1586" y2="200">
+      <stop offset="0" stop-color="#7a2b90" />
+      <stop offset="0.6" stop-color="#6e2c91" />
+      <stop offset="0.88" stop-color="#692d91" />
+      <stop offset="1" stop-color="#653896" />
+    </linearGradient>
+    <radialGradient id="cyan">
+      <stop offset="0" stop-color="#0fa8e4" stop-opacity="0.5" />
+      <stop offset="0.5" stop-color="#0fa8e4" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#0fa8e4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="pink">
+      <stop offset="0" stop-color="#8c2a90" stop-opacity="0.45" />
+      <stop offset="0.5" stop-color="#8c2a90" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#8c2a90" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <path fill="url(#main)" d="M0 0h1586v1000H0z" />
+  <ellipse cx="640" cy="500" rx="330" ry="75" fill="url(#cyan)" />
+  <ellipse cx="1230" cy="610" rx="420" ry="110" fill="url(#pink)" />
+  <path fill="url(#side)" d="M0 0H85C92 118 176 204 290 238L830 414L400 588C280 636 280 818 400 862L855 1000H0z" />
+  <path fill="url(#corner)" d="M872 766L1480 608C1520 597 1556 580 1586 556V1000H1322C1314 984 1304 975 1290 968z" />
+  <path fill="url(#fold)" d="M1120 0H1586V222C1556 204 1520 188 1480 172z" />
+</svg>

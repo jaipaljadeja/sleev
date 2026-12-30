@@ -1,0 +1,18 @@
+name: Visa Platinum
+type: credit-card
+issuer: canara-bank
+networks:
+  - network: visa
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+    sources:
+      - label: Canara Bank lounge access
+        url: https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features
+    verifiedAt: 2026-12-25

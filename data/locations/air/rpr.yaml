@@ -1,0 +1,25 @@
+code: RPR
+name: Swami Vivekananda Airport
+city: Raipur
+country: IN
+terminals:
+  - code: T1
+    name: Terminal 1
+lounges:
+  - id: air/rpr/airr-lounge-t1-dom
+    name: Airr Lounge
+    terminal: T1
+    area: domestic
+    status: open
+    operator: adl
+    accepts:
+      networks:
+        - visa
+    sources:
+      - label: Visa India lounge list
+        url: https://www.visa.co.in/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf
+    verifiedAt: 2026-12-25
+  - id: air/rpr/modern-lounge
+    name: The Lounge
+    terminal: T1
+    area: domestic

@@ -1,0 +1,37 @@
+name: Winnings
+type: credit-card
+issuer: idbi-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary-and-addon
+      program: rupay-lounge-program
+    sources:
+      - label: IDBI Bank lounge access
+        url: https://www.idbi.bank.in/Winnings-credit-card.aspx
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary-and-addon
+      program: rupay-lounge-program
+      note: 2 visits in each half of the year.
+    sources:
+      - label: IDBI Bank lounge access
+        url: https://www.idbi.bank.in/Winnings-credit-card.aspx
+    verifiedAt: 2026-12-25

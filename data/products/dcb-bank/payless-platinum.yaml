@@ -1,0 +1,19 @@
+name: PayLess Platinum
+type: credit-card
+issuer: dcb-bank
+networks:
+  - network: rupay
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      program: rupay-lounge-program
+    sources:
+      - label: DCB Bank lounge access
+        url: https://www.dcb.bank.in/api/dcb/assets/2026-02/MITC-for-DCB-Payless-Credit-Card.pdf
+    verifiedAt: 2026-12-25

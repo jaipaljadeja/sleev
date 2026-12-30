@@ -1,0 +1,41 @@
+name: Celesta
+type: credit-card
+issuer: federal-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "60000"
+          currency: INR
+          window: previous-quarter
+        holder: primary
+    sources:
+      - label: Federal Bank card page
+        url: https://www.federal.bank.in/visa-celesta-credit-card
+      - label: Federal Bank lounge terms
+        url: https://www.federal.bank.in/airport-lounge-access-for-credit-cards-terms-and-conditions
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 2
+        period: year
+      program: dreamfolks
+    sources:
+      - label: Federal Bank card page
+        url: https://www.federal.bank.in/visa-celesta-credit-card
+    verifiedAt: 2026-12-25
+sources:
+  - label: Federal Bank
+    url: https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program
+verifiedAt: 2026-12-25

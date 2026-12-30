@@ -1,0 +1,26 @@
+name: Diamant
+type: credit-card
+issuer: icici-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      coverage:
+        set: icici-bank/credit-cards
+    sources:
+      - label: ICICI Bank lounge list
+        url: https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/domestic_consolidated_lounge_list-1.pdf
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+    verifiedAt: 2026-12-25
+    sources:
+      - label: ICICI Bank international lounge access
+        url: https://www.icici.bank.in/personal-banking/cards/credit-card/international-airport-lounge-access

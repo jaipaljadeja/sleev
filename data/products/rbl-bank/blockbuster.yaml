@@ -1,0 +1,18 @@
+name: Blockbuster
+type: credit-card
+issuer: rbl-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 1
+        period: quarter
+      coverage:
+        set: rbl-bank/credit-cards
+    sources:
+      - label: RBL Bank Blockbuster terms
+        url: https://webassets.rbl.bank.in/document/credit-cards/terms-conditions-blockbuster.pdf
+    verifiedAt: 2026-12-25

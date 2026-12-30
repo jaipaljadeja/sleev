@@ -1,0 +1,6 @@
+name: Kwik
+type: credit-card
+issuer: yes-bank
+networks:
+  - network: rupay
+notes: Not found on the bank’s website, so this card may be old or have another name.

@@ -1,0 +1,33 @@
+name: Corporate Wealth Signature
+type: credit-card
+issuer: kotak-mahindra-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        holder: primary
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/corporate-wealth-signature-credit-card.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      conditions:
+        holder: primary
+      program: priority-pass
+    verifiedAt: 2026-12-25
+    sources:
+      - label: Kotak corporate cards
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/corporate-credit-card/features.html

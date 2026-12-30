@@ -1,0 +1,40 @@
+name: Solitaire
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: light
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      guests:
+        visits: 2
+        period: year
+      conditions:
+        holder: primary-and-addon
+      note: Guest visits are for the main cardholder only.
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card/lounge-program.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      guests:
+        visits: 2
+        period: year
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+      note: Guest visits are for the main cardholder only.
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card/lounge-program.html
+    verifiedAt: 2026-12-25

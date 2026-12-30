@@ -1,0 +1,10 @@
+name: IndiGo 6E Rewards
+type: credit-card
+issuer: kotak-mahindra-bank
+aliases:
+  - Indigo
+status: replaced
+replacedBy: kotak-mahindra-bank/indigo
+sources:
+  - label: Kotak credit card questions
+    url: https://www.kotak.bank.in/en/get-help/credit-card.html

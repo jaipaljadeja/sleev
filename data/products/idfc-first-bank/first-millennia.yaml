@@ -1,0 +1,10 @@
+name: FIRST Millennia
+type: credit-card
+issuer: idfc-first-bank
+designs:
+  - id: bg
+    text: light
+sources:
+  - label: IDFC FIRST Bank
+    url: https://www.idfcfirst.bank.in/credit-card
+verifiedAt: 2026-12-25

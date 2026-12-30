@@ -1,0 +1,36 @@
+name: First
+type: credit-card
+issuer: yes-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        spend:
+          amount: "100000"
+          currency: INR
+          window: previous-quarter
+        holder: primary-and-addon
+      coverage:
+        set: yes-bank/credit-cards
+      note: The spend was ₹75,000 before 1 January 2027. The bank’s pages disagree on free guest visits, so ask first.
+    sources:
+      - label: YES Bank card page
+        url: https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-credit-card
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance:
+        visits: 4
+        period: year
+      note: The bank’s international lounge PDF says unlimited, but the card page says 4 a year.
+    sources:
+      - label: YES Bank card page
+        url: https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-credit-card
+    verifiedAt: 2026-12-25

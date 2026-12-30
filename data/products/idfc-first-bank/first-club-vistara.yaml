@@ -1,0 +1,8 @@
+name: Club Vistara
+type: credit-card
+issuer: idfc-first-bank
+status: discontinued
+discontinuedOn: 2026-09-30
+sources:
+  - label: IDFC FIRST Bank card page
+    url: https://www.idfcfirst.bank.in/credit-card/vistara-credit-card

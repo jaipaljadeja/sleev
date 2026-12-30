@@ -1,0 +1,23 @@
+name: Pride Signature
+type: credit-card
+issuer: axis-bank
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance:
+        visits: 2
+        period: quarter
+      conditions:
+        spend:
+          amount: "50000"
+          currency: INR
+          window: previous-3-months
+      coverage:
+        set: axis-bank/set-a
+    sources:
+      - label: Axis Bank lounge program
+        url: https://www.axisbank.com/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf
+    verifiedAt: 2026-12-25

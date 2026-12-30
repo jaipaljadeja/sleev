@@ -1,0 +1,32 @@
+name: White Reserve
+type: credit-card
+issuer: kotak-mahindra-bank
+designs:
+  - id: bg
+    text: dark
+benefits:
+  - type: lounge
+    title: Domestic Lounges
+    loungeAccess:
+      state: known
+      where: domestic
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/white-reserve-credit-card/lounge-program.html
+    verifiedAt: 2026-12-25
+  - type: lounge
+    title: International Lounges
+    loungeAccess:
+      state: known
+      where: international
+      allowance: unlimited
+      conditions:
+        holder: primary-and-addon
+      program: priority-pass
+    sources:
+      - label: Kotak Mahindra Bank lounge access
+        url: https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/white-reserve-credit-card/lounge-program.html
+    verifiedAt: 2026-12-25
